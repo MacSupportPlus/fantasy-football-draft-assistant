@@ -968,14 +968,6 @@
     "gsisId": "00-0034348"
   },
   {
-    "sleeperId": "5086",
-    "name": "Marquez Valdes-Scantling",
-    "position": "WR",
-    "team": "PIT",
-    "fantasyProsId": 17528,
-    "gsisId": "00-0034272"
-  },
-  {
     "sleeperId": "5095",
     "name": "Daniel Carlson",
     "position": "K",
@@ -1384,6 +1376,14 @@
     "gsisId": "00-0035282"
   },
   {
+    "sleeperId": "6268",
+    "name": "Matthew Wright",
+    "position": "K",
+    "team": "TEN",
+    "fantasyProsId": 18779,
+    "gsisId": "00-0035189"
+  },
+  {
     "sleeperId": "6271",
     "name": "Olamide Zaccheaus",
     "position": "WR",
@@ -1494,14 +1494,6 @@
     "team": "NYG",
     "fantasyProsId": 19093,
     "gsisId": "00-0035645"
-  },
-  {
-    "sleeperId": "6768",
-    "name": "Tua Tagovailoa",
-    "position": "QB",
-    "team": "ATL",
-    "fantasyProsId": 19198,
-    "gsisId": "00-0036212"
   },
   {
     "sleeperId": "6770",
@@ -1734,14 +1726,6 @@
     "team": "PIT",
     "fantasyProsId": 19647,
     "gsisId": "00-0036139"
-  },
-  {
-    "sleeperId": "7039",
-    "name": "Cody White",
-    "position": "WR",
-    "team": "LV",
-    "fantasyProsId": 19739,
-    "gsisId": "00-0035891"
   },
   {
     "sleeperId": "7042",
@@ -3752,14 +3736,6 @@
     "gsisId": "00-0038496"
   },
   {
-    "sleeperId": "11311",
-    "name": "Jason Brownlee",
-    "position": "WR",
-    "team": "TEN",
-    "fantasyProsId": 25754,
-    "gsisId": "00-0038492"
-  },
-  {
     "sleeperId": "11320",
     "name": "Nikko Remigio",
     "position": "WR",
@@ -3830,14 +3806,6 @@
     "team": "SEA",
     "fantasyProsId": 25885,
     "gsisId": "00-0038797"
-  },
-  {
-    "sleeperId": "11439",
-    "name": "Jaleel McLaughlin",
-    "position": "RB",
-    "team": "CLE",
-    "fantasyProsId": 25876,
-    "gsisId": "00-0038794"
   },
   {
     "sleeperId": "11474",
@@ -4318,14 +4286,6 @@
     "team": "MIA",
     "fantasyProsId": 25987,
     "gsisId": "00-0039874"
-  },
-  {
-    "sleeperId": "11644",
-    "name": "Cody Schrader",
-    "position": "RB",
-    "team": "DEN",
-    "fantasyProsId": 26216,
-    "gsisId": "00-0039703"
   },
   {
     "sleeperId": "11646",
@@ -6804,6 +6764,14 @@
     "name": "Joseph Manjack IV",
     "position": "WR",
     "team": "NYJ",
+    "fantasyProsId": null,
+    "gsisId": null
+  },
+  {
+    "sleeperId": "13744",
+    "name": "Cameron Ross",
+    "position": "WR",
+    "team": "KC",
     "fantasyProsId": null,
     "gsisId": null
   },

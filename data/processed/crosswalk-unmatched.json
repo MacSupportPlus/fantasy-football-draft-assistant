@@ -36,6 +36,13 @@
   },
   {
     "source": "fantasypros",
+    "name": "Tua Tagovailoa",
+    "position": "QB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
     "name": "Hollywood Brown",
     "position": "WR",
     "team": "FA",
@@ -45,6 +52,13 @@
     "source": "fantasypros",
     "name": "Darius Slayton",
     "position": "WR",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Jaleel McLaughlin",
+    "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -206,6 +220,13 @@
     "source": "fantasypros",
     "name": "Alexander Mattison",
     "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Marquez Valdes-Scantling",
+    "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -521,6 +542,13 @@
     "source": "fantasypros",
     "name": "Jonathan Ward",
     "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Jason Brownlee",
+    "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -904,6 +932,13 @@
   },
   {
     "source": "fantasypros",
+    "name": "Cody Schrader",
+    "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
     "name": "Byron Pringle",
     "position": "WR",
     "team": "FA",
@@ -1081,6 +1116,13 @@
     "source": "fantasypros",
     "name": "Ulysses Bentley IV",
     "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Cody White",
+    "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -2409,6 +2451,13 @@
   },
   {
     "source": "nflverse",
+    "name": "Marquez Valdes-Scantling",
+    "position": "WR",
+    "team": "NO",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
     "name": "Equanimeous St. Brown",
     "position": "WR",
     "team": "CHI",
@@ -3095,6 +3144,13 @@
   },
   {
     "source": "nflverse",
+    "name": "Cody White",
+    "position": "WR",
+    "team": "SEA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
     "name": "Jonathan Ward",
     "position": "RB",
     "team": "PIT",
@@ -3182,6 +3238,13 @@
     "name": "Gabe Davis",
     "position": "WR",
     "team": "JAX",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
+    "name": "Tua Tagovailoa",
+    "position": "QB",
+    "team": "MIA",
     "reason": "no-name-match"
   },
   {
@@ -4166,6 +4229,13 @@
   },
   {
     "source": "nflverse",
+    "name": "Jason Brownlee",
+    "position": "WR",
+    "team": "NYJ",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
     "name": "Clayton Tune",
     "position": "QB",
     "team": "ARI",
@@ -4232,6 +4302,13 @@
     "name": "Hunter Luepke",
     "position": "FB",
     "team": "DAL",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
+    "name": "Jaleel McLaughlin",
+    "position": "RB",
+    "team": "DEN",
     "reason": "no-name-match"
   },
   {
@@ -4645,6 +4722,13 @@
     "name": "Dell Pettus",
     "position": "FS",
     "team": "NE",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
+    "name": "Cody Schrader",
+    "position": "RB",
+    "team": "LA",
     "reason": "no-name-match"
   },
   {
