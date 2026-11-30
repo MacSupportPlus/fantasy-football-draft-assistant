@@ -1,13 +1,6 @@
 [
   {
     "source": "fantasypros",
-    "name": "Daniel Jones",
-    "position": "QB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Travis Hunter",
     "position": "WR",
     "team": "JAC",
@@ -57,13 +50,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Jaleel McLaughlin",
-    "position": "RB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Jarquez Hunter",
     "position": "RB",
     "team": "FA",
@@ -108,13 +94,6 @@
     "source": "fantasypros",
     "name": "Nick Folk",
     "position": "K",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Dameon Pierce",
-    "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -388,13 +367,6 @@
     "source": "fantasypros",
     "name": "Avery Williams",
     "position": "RB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Josiah Deguara",
-    "position": "TE",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -1116,13 +1088,6 @@
     "source": "fantasypros",
     "name": "Ulysses Bentley IV",
     "position": "RB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Cody White",
-    "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -3067,13 +3032,6 @@
   },
   {
     "source": "nflverse",
-    "name": "Daniel Jones",
-    "position": "QB",
-    "team": "NYG",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
     "name": "Jakob Johnson",
     "position": "FB",
     "team": "LV",
@@ -3140,13 +3098,6 @@
     "name": "Tommy Townsend",
     "position": "P",
     "team": "KC",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Cody White",
-    "position": "WR",
-    "team": "SEA",
     "reason": "no-name-match"
   },
   {
@@ -3350,13 +3301,6 @@
     "name": "Ashtyn Davis",
     "position": "SS",
     "team": "NYJ",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Josiah Deguara",
-    "position": "TE",
-    "team": "JAX",
     "reason": "no-name-match"
   },
   {
@@ -3707,13 +3651,6 @@
     "name": "David Bell",
     "position": "WR",
     "team": "CLE",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Dameon Pierce",
-    "position": "RB",
-    "team": "HOU",
     "reason": "no-name-match"
   },
   {
@@ -4236,13 +4173,6 @@
   },
   {
     "source": "nflverse",
-    "name": "Clayton Tune",
-    "position": "QB",
-    "team": "ARI",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
     "name": "Dorian Thompson-Robinson",
     "position": "QB",
     "team": "CLE",
@@ -4302,13 +4232,6 @@
     "name": "Hunter Luepke",
     "position": "FB",
     "team": "DAL",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Jaleel McLaughlin",
-    "position": "RB",
-    "team": "DEN",
     "reason": "no-name-match"
   },
   {

@@ -1152,6 +1152,14 @@
     "gsisId": "00-0035676"
   },
   {
+    "sleeperId": "5870",
+    "name": "Daniel Jones",
+    "position": "QB",
+    "team": "ATL",
+    "fantasyProsId": 18232,
+    "gsisId": "00-0035710"
+  },
+  {
     "sleeperId": "5872",
     "name": "Deebo Samuel Sr.",
     "position": "WR",
@@ -1728,6 +1736,14 @@
     "gsisId": "00-0036139"
   },
   {
+    "sleeperId": "7039",
+    "name": "Cody White",
+    "position": "WR",
+    "team": "MIN",
+    "fantasyProsId": 19739,
+    "gsisId": "00-0035891"
+  },
+  {
     "sleeperId": "7042",
     "name": "Tyler Bass",
     "position": "K",
@@ -1750,6 +1766,14 @@
     "team": "MIN",
     "fantasyProsId": 19590,
     "gsisId": "00-0036259"
+  },
+  {
+    "sleeperId": "7050",
+    "name": "Josiah Deguara",
+    "position": "TE",
+    "team": "SF",
+    "fantasyProsId": 19456,
+    "gsisId": "00-0036332"
   },
   {
     "sleeperId": "7066",
@@ -2406,6 +2430,14 @@
     "team": "LAC",
     "fantasyProsId": 22756,
     "gsisId": "00-0038046"
+  },
+  {
+    "sleeperId": "8129",
+    "name": "Dameon Pierce",
+    "position": "RB",
+    "team": "CHI",
+    "fantasyProsId": 22947,
+    "gsisId": "00-0037258"
   },
   {
     "sleeperId": "8130",
@@ -3344,6 +3376,14 @@
     "gsisId": "00-0038998"
   },
   {
+    "sleeperId": "10217",
+    "name": "Clayton Tune",
+    "position": "QB",
+    "team": "BUF",
+    "fantasyProsId": 25227,
+    "gsisId": "00-0038582"
+  },
+  {
     "sleeperId": "10218",
     "name": "Xavier Hutchinson",
     "position": "WR",
@@ -3806,6 +3846,14 @@
     "team": "SEA",
     "fantasyProsId": 25885,
     "gsisId": "00-0038797"
+  },
+  {
+    "sleeperId": "11439",
+    "name": "Jaleel McLaughlin",
+    "position": "RB",
+    "team": "LAC",
+    "fantasyProsId": 25876,
+    "gsisId": "00-0038794"
   },
   {
     "sleeperId": "11474",
