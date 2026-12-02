@@ -360,7 +360,7 @@
     "injuryStatus": null,
     "yearsExp": 11,
     "age": 33,
-    "searchRank": 104
+    "searchRank": 105
   },
   {
     "id": "2505",
@@ -686,8 +686,8 @@
     "name": "Deshaun Watson",
     "position": "QB",
     "team": "CLE",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 9,
     "age": 31,
     "searchRank": 291
@@ -876,7 +876,7 @@
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 9,
-    "age": 31,
+    "age": 32,
     "searchRank": 85
   },
   {
@@ -1537,7 +1537,7 @@
     "injuryStatus": null,
     "yearsExp": 7,
     "age": 29,
-    "searchRank": 87
+    "searchRank": 89
   },
   {
     "id": "5850",
@@ -1555,8 +1555,8 @@
     "name": "Drew Lock",
     "position": "QB",
     "team": "SEA",
-    "status": "Active",
-    "injuryStatus": null,
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 7,
     "age": 30,
     "searchRank": 691
@@ -1790,7 +1790,7 @@
     "injuryStatus": null,
     "yearsExp": 7,
     "age": 30,
-    "searchRank": 600
+    "searchRank": 601
   },
   {
     "id": "6039",
@@ -1897,21 +1897,10 @@
     "position": "QB",
     "team": "TB",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 7,
     "age": 31,
     "searchRank": 602
-  },
-  {
-    "id": "6268",
-    "name": "Matthew Wright",
-    "position": "K",
-    "team": "TEN",
-    "status": "Active",
-    "injuryStatus": "Out",
-    "yearsExp": 7,
-    "age": 30,
-    "searchRank": 500
   },
   {
     "id": "6271",
@@ -2222,17 +2211,6 @@
     "searchRank": 488
   },
   {
-    "id": "6828",
-    "name": "AJ Dillon",
-    "position": "RB",
-    "team": "CAR",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 6,
-    "age": 28,
-    "searchRank": 688
-  },
-  {
     "id": "6847",
     "name": "Devin Duvernay",
     "position": "WR",
@@ -2307,7 +2285,7 @@
     "injuryStatus": "IR",
     "yearsExp": 6,
     "age": 28,
-    "searchRank": 29
+    "searchRank": 27
   },
   {
     "id": "6918",
@@ -2319,6 +2297,17 @@
     "yearsExp": 6,
     "age": 27,
     "searchRank": 528
+  },
+  {
+    "id": "6920",
+    "name": "Isaiah Hodgins",
+    "position": "WR",
+    "team": "PIT",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 6,
+    "age": 28,
+    "searchRank": 9999999
   },
   {
     "id": "6927",
@@ -2341,6 +2330,17 @@
     "yearsExp": 6,
     "age": 28,
     "searchRank": 677
+  },
+  {
+    "id": "6957",
+    "name": "James Proche II",
+    "position": "WR",
+    "team": "TEN",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 6,
+    "age": 30,
+    "searchRank": 466
   },
   {
     "id": "6964",
@@ -2418,17 +2418,6 @@
     "yearsExp": 2,
     "age": 24,
     "searchRank": 9999999
-  },
-  {
-    "id": "7049",
-    "name": "Jauan Jennings",
-    "position": "WR",
-    "team": "MIN",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 6,
-    "age": 29,
-    "searchRank": 123
   },
   {
     "id": "7050",
@@ -2612,7 +2601,7 @@
     "position": "TE",
     "team": "CAR",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5,
     "age": 28,
     "searchRank": 678
@@ -2733,7 +2722,7 @@
     "position": "RB",
     "team": "TB",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5,
     "age": 27,
     "searchRank": 86
@@ -2747,7 +2736,7 @@
     "injuryStatus": "Out",
     "yearsExp": 5,
     "age": 26,
-    "searchRank": 456
+    "searchRank": 454
   },
   {
     "id": "7569",
@@ -3044,7 +3033,7 @@
     "injuryStatus": "IR",
     "yearsExp": 5,
     "age": 29,
-    "searchRank": 592
+    "searchRank": 593
   },
   {
     "id": "7812",
@@ -3077,7 +3066,7 @@
     "injuryStatus": null,
     "yearsExp": 5,
     "age": 27,
-    "searchRank": 155
+    "searchRank": 153
   },
   {
     "id": "7842",
@@ -3536,7 +3525,7 @@
     "position": "RB",
     "team": "LAR",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 26,
     "searchRank": 13
@@ -4056,7 +4045,7 @@
     "injuryStatus": "Out",
     "yearsExp": 4,
     "age": 28,
-    "searchRank": 547
+    "searchRank": 545
   },
   {
     "id": "8676",
@@ -4254,7 +4243,7 @@
     "injuryStatus": null,
     "yearsExp": 3,
     "age": 24,
-    "searchRank": 471
+    "searchRank": 473
   },
   {
     "id": "9230",
@@ -4320,7 +4309,7 @@
     "injuryStatus": null,
     "yearsExp": 3,
     "age": 26,
-    "searchRank": 63
+    "searchRank": 65
   },
   {
     "id": "9486",
@@ -4672,7 +4661,7 @@
     "injuryStatus": null,
     "yearsExp": 3,
     "age": 27,
-    "searchRank": 127
+    "searchRank": 125
   },
   {
     "id": "10220",
@@ -5464,7 +5453,7 @@
     "injuryStatus": null,
     "yearsExp": 2,
     "age": 25,
-    "searchRank": 22
+    "searchRank": 20
   },
   {
     "id": "11570",
@@ -5735,11 +5724,11 @@
     "name": "Malik Washington",
     "position": "WR",
     "team": "MIA",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 2,
     "age": 25,
-    "searchRank": 176
+    "searchRank": 177
   },
   {
     "id": "11616",
@@ -5783,7 +5772,7 @@
     "injuryStatus": null,
     "yearsExp": 2,
     "age": 24,
-    "searchRank": 63
+    "searchRank": 65
   },
   {
     "id": "11623",
@@ -5960,6 +5949,17 @@
     "yearsExp": 2,
     "age": 23,
     "searchRank": 174
+  },
+  {
+    "id": "11644",
+    "name": "Cody Schrader",
+    "position": "RB",
+    "team": "DEN",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 2,
+    "age": 27,
+    "searchRank": 665
   },
   {
     "id": "11646",
@@ -6605,7 +6605,7 @@
     "position": "WR",
     "team": "TB",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 1,
     "age": 24,
     "searchRank": 674
@@ -6707,7 +6707,7 @@
     "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 22,
-    "searchRank": 383
+    "searchRank": 385
   },
   {
     "id": "12496",
@@ -6872,7 +6872,7 @@
     "injuryStatus": "Out",
     "yearsExp": 1,
     "age": 23,
-    "searchRank": 495
+    "searchRank": 497
   },
   {
     "id": "12511",
@@ -6938,7 +6938,7 @@
     "injuryStatus": null,
     "yearsExp": 1,
     "age": 24,
-    "searchRank": 48
+    "searchRank": 49
   },
   {
     "id": "12519",
@@ -7025,7 +7025,7 @@
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 1,
-    "age": 22,
+    "age": 23,
     "searchRank": 12
   },
   {
@@ -7169,15 +7169,15 @@
     "injuryStatus": null,
     "yearsExp": 1,
     "age": 22,
-    "searchRank": 512
+    "searchRank": 510
   },
   {
     "id": "12545",
     "name": "Tyler Shough",
     "position": "QB",
     "team": "NO",
-    "status": "Active",
-    "injuryStatus": "Questionable",
+    "status": "Inactive",
+    "injuryStatus": "Out",
     "yearsExp": 1,
     "age": 27,
     "searchRank": 88
@@ -7258,6 +7258,17 @@
     "yearsExp": 1,
     "age": 25,
     "searchRank": 241
+  },
+  {
+    "id": "12699",
+    "name": "LaJohntay Wester",
+    "position": "WR",
+    "team": "NYG",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 1,
+    "age": 24,
+    "searchRank": 689
   },
   {
     "id": "12700",
@@ -7725,7 +7736,7 @@
     "id": "12971",
     "name": "Ke'Shawn Williams",
     "position": "WR",
-    "team": "CIN",
+    "team": "ARI",
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 1,
@@ -7983,7 +7994,7 @@
     "injuryStatus": null,
     "yearsExp": 0,
     "age": 26,
-    "searchRank": 624
+    "searchRank": 622
   },
   {
     "id": "13268",
@@ -8048,7 +8059,7 @@
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 0,
-    "age": 22,
+    "age": 23,
     "searchRank": 194
   },
   {
@@ -8137,7 +8148,7 @@
     "injuryStatus": null,
     "yearsExp": 0,
     "age": 23,
-    "searchRank": 199
+    "searchRank": 201
   },
   {
     "id": "13286",
@@ -8731,7 +8742,7 @@
     "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 22,
-    "searchRank": 484
+    "searchRank": 482
   },
   {
     "id": "13401",
@@ -8852,7 +8863,7 @@
     "injuryStatus": null,
     "yearsExp": 0,
     "age": 25,
-    "searchRank": 162
+    "searchRank": 161
   },
   {
     "id": "13415",
@@ -8860,7 +8871,7 @@
     "position": "QB",
     "team": "CAR",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 25,
     "searchRank": 692
@@ -8929,7 +8940,7 @@
     "injuryStatus": null,
     "yearsExp": 0,
     "age": 22,
-    "searchRank": 365
+    "searchRank": 363
   },
   {
     "id": "13422",
@@ -9182,7 +9193,7 @@
     "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 25,
-    "searchRank": 631
+    "searchRank": 629
   },
   {
     "id": "13580",
@@ -9254,7 +9265,7 @@
     "id": "13621",
     "name": "Dillon Bell",
     "position": "WR",
-    "team": "MIN",
+    "team": "CLE",
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 0,
