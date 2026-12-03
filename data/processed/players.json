@@ -203,7 +203,7 @@
     "position": "QB",
     "team": "CHI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 14,
     "age": 38,
     "searchRank": 555
@@ -302,7 +302,7 @@
     "position": "WR",
     "team": "SF",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 12,
     "age": 33,
     "searchRank": 60
@@ -313,7 +313,7 @@
     "position": "QB",
     "team": "NYG",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 11,
     "age": 32,
     "searchRank": 468
@@ -368,7 +368,7 @@
     "position": "TE",
     "team": "CAR",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 11,
     "age": 34,
     "searchRank": 355
@@ -445,7 +445,7 @@
     "position": "QB",
     "team": "MIN",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 10,
     "age": 33,
     "searchRank": 633
@@ -555,7 +555,7 @@
     "position": "TE",
     "team": "LAR",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 10,
     "age": 33,
     "searchRank": 652
@@ -698,7 +698,7 @@
     "position": "TE",
     "team": "LAC",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 9,
     "age": 30,
     "searchRank": 131
@@ -1004,7 +1004,7 @@
     "id": "4464",
     "name": "Nick Mullens",
     "position": "QB",
-    "team": "JAX",
+    "team": "SEA",
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 9,
@@ -1039,7 +1039,7 @@
     "position": "RB",
     "team": "WAS",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 9,
     "age": 31,
     "searchRank": 632
@@ -1054,6 +1054,17 @@
     "yearsExp": 1,
     "age": null,
     "searchRank": 9999999
+  },
+  {
+    "id": "4718",
+    "name": "Dare Ogunbowale",
+    "position": "RB",
+    "team": "HOU",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 9,
+    "age": 32,
+    "searchRank": 662
   },
   {
     "id": "4744",
@@ -1314,7 +1325,7 @@
     "position": "TE",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Doubtful",
     "yearsExp": 8,
     "age": 31,
     "searchRank": 94
@@ -1329,6 +1340,17 @@
     "yearsExp": 8,
     "age": 31,
     "searchRank": 72
+  },
+  {
+    "id": "5086",
+    "name": "Marquez Valdes-Scantling",
+    "position": "WR",
+    "team": "DAL",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 8,
+    "age": 32,
+    "searchRank": 630
   },
   {
     "id": "5095",
@@ -1545,7 +1567,7 @@
     "position": "RB",
     "team": "GB",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 7,
     "age": 28,
     "searchRank": 20
@@ -1567,7 +1589,7 @@
     "position": "TE",
     "team": "NO",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 7,
     "age": 29,
     "searchRank": 642
@@ -1611,7 +1633,7 @@
     "position": "RB",
     "team": "HOU",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 7,
     "age": 29,
     "searchRank": 42
@@ -1655,7 +1677,7 @@
     "position": "WR",
     "team": "DEN",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 7,
     "age": 28,
     "searchRank": 630
@@ -1666,7 +1688,7 @@
     "position": "WR",
     "team": "JAX",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 7,
     "age": 30,
     "searchRank": 77
@@ -1897,7 +1919,7 @@
     "position": "QB",
     "team": "TB",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 7,
     "age": 31,
     "searchRank": 602
@@ -2035,6 +2057,17 @@
     "searchRank": 199
   },
   {
+    "id": "6659",
+    "name": "Craig Reynolds",
+    "position": "RB",
+    "team": "TB",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 7,
+    "age": 30,
+    "searchRank": 614
+  },
+  {
     "id": "6677",
     "name": "Joe Forson",
     "position": "WR",
@@ -2073,7 +2106,7 @@
     "position": "WR",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6,
     "age": 27,
     "searchRank": 160
@@ -2117,7 +2150,7 @@
     "position": "QB",
     "team": "LAC",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 6,
     "age": 28,
     "searchRank": 33
@@ -2139,7 +2172,7 @@
     "position": "WR",
     "team": "CIN",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 6,
     "age": 27,
     "searchRank": 36
@@ -2172,7 +2205,7 @@
     "position": "RB",
     "team": "DEN",
     "status": "Active",
-    "injuryStatus": "Sus",
+    "injuryStatus": null,
     "yearsExp": 6,
     "age": 27,
     "searchRank": 68
@@ -2211,15 +2244,15 @@
     "searchRank": 488
   },
   {
-    "id": "6847",
-    "name": "Devin Duvernay",
-    "position": "WR",
-    "team": "ARI",
+    "id": "6828",
+    "name": "AJ Dillon",
+    "position": "RB",
+    "team": "PHI",
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 6,
-    "age": 29,
-    "searchRank": 636
+    "age": 28,
+    "searchRank": 688
   },
   {
     "id": "6850",
@@ -2370,7 +2403,7 @@
     "position": "TE",
     "team": "NO",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 6,
     "age": 30,
     "searchRank": 103
@@ -2513,7 +2546,7 @@
     "position": "RB",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6,
     "age": 29,
     "searchRank": 625
@@ -2590,7 +2623,7 @@
     "position": "QB",
     "team": "SF",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5,
     "age": 28,
     "searchRank": 403
@@ -2623,7 +2656,7 @@
     "position": "TE",
     "team": "JAX",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5,
     "age": 27,
     "searchRank": 550
@@ -2645,7 +2678,7 @@
     "position": "QB",
     "team": "NO",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 5,
     "age": 27,
     "searchRank": 684
@@ -2684,17 +2717,6 @@
     "searchRank": 67
   },
   {
-    "id": "7561",
-    "name": "Elijah Mitchell",
-    "position": "RB",
-    "team": "PHI",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 5,
-    "age": 28,
-    "searchRank": 532
-  },
-  {
     "id": "7562",
     "name": "Tutu Atwell",
     "position": "WR",
@@ -2721,8 +2743,8 @@
     "name": "Kenny Gainwell",
     "position": "RB",
     "team": "TB",
-    "status": "Active",
-    "injuryStatus": "Questionable",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 5,
     "age": 27,
     "searchRank": 86
@@ -2733,7 +2755,7 @@
     "position": "TE",
     "team": "HOU",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 5,
     "age": 26,
     "searchRank": 454
@@ -2766,7 +2788,7 @@
     "position": "QB",
     "team": "DEN",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 5,
     "age": 28,
     "searchRank": 371
@@ -2860,15 +2882,15 @@
     "searchRank": 563
   },
   {
-    "id": "7597",
-    "name": "Kenny Yeboah",
-    "position": "TE",
+    "id": "7599",
+    "name": "Jermar Jefferson",
+    "position": "RB",
     "team": "ARI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 5,
-    "age": 28,
-    "searchRank": 645
+    "age": 26,
+    "searchRank": 272
   },
   {
     "id": "7600",
@@ -3195,7 +3217,7 @@
     "position": "TE",
     "team": "DAL",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 27,
     "searchRank": 97
@@ -3261,7 +3283,7 @@
     "position": "WR",
     "team": "ATL",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 26,
     "searchRank": 508
@@ -3283,7 +3305,7 @@
     "position": "RB",
     "team": "ARI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Doubtful",
     "yearsExp": 4,
     "age": 25,
     "searchRank": 669
@@ -3525,7 +3547,7 @@
     "position": "RB",
     "team": "LAR",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 4,
     "age": 26,
     "searchRank": 13
@@ -3536,7 +3558,7 @@
     "position": "RB",
     "team": "KC",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 4,
     "age": 26,
     "searchRank": 19
@@ -3602,7 +3624,7 @@
     "position": "WR",
     "team": "GB",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 27,
     "searchRank": 64
@@ -3635,7 +3657,7 @@
     "position": "TE",
     "team": "MIA",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 26,
     "searchRank": 230
@@ -3646,7 +3668,7 @@
     "position": "TE",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 4,
     "age": 27,
     "searchRank": 668
@@ -3679,7 +3701,7 @@
     "position": "QB",
     "team": "SF",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 26,
     "searchRank": 56
@@ -4273,7 +4295,7 @@
     "position": "TE",
     "team": "JAX",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 25,
     "searchRank": 104
@@ -4328,7 +4350,7 @@
     "position": "WR",
     "team": "JAX",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 24,
     "searchRank": 68
@@ -4343,6 +4365,17 @@
     "yearsExp": 3,
     "age": 24,
     "searchRank": 6
+  },
+  {
+    "id": "9489",
+    "name": "Justin Shorter",
+    "position": "WR",
+    "team": "PHI",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 3,
+    "age": 26,
+    "searchRank": 696
   },
   {
     "id": "9490",
@@ -4427,7 +4460,7 @@
     "position": "WR",
     "team": "HOU",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 24,
     "searchRank": 164
@@ -4482,7 +4515,7 @@
     "position": "RB",
     "team": "LAC",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 24,
     "searchRank": 148
@@ -4493,7 +4526,7 @@
     "position": "RB",
     "team": "SEA",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3,
     "age": 25,
     "searchRank": 101
@@ -4515,7 +4548,7 @@
     "position": "WR",
     "team": "MIN",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 24,
     "searchRank": 99
@@ -4724,7 +4757,7 @@
     "position": "WR",
     "team": "DAL",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 25,
     "searchRank": 673
@@ -4801,7 +4834,7 @@
     "position": "WR",
     "team": "LAC",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 26,
     "searchRank": 615
@@ -4812,7 +4845,7 @@
     "position": "RB",
     "team": "CHI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 3,
     "age": 25,
     "searchRank": 681
@@ -4944,7 +4977,7 @@
     "position": "WR",
     "team": "MIA",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 26,
     "searchRank": 682
@@ -5093,17 +5126,6 @@
     "searchRank": 546
   },
   {
-    "id": "11257",
-    "name": "Shedrick Jackson",
-    "position": "WR",
-    "team": "ARI",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 3,
-    "age": 27,
-    "searchRank": 587
-  },
-  {
     "id": "11261",
     "name": "Andre Szmyt",
     "position": "K",
@@ -5186,7 +5208,7 @@
     "position": "WR",
     "team": "HOU",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 27,
     "searchRank": 498
@@ -5274,7 +5296,7 @@
     "position": "RB",
     "team": "SEA",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 3,
     "age": 27,
     "searchRank": 161
@@ -5395,7 +5417,7 @@
     "position": "QB",
     "team": "CHI",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 2,
     "age": 25,
     "searchRank": 22
@@ -5527,7 +5549,7 @@
     "position": "RB",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2,
     "age": 24,
     "searchRank": 686
@@ -5559,8 +5581,8 @@
     "name": "Jonathon Brooks",
     "position": "RB",
     "team": "CAR",
-    "status": "Inactive",
-    "injuryStatus": "IR",
+    "status": "Active",
+    "injuryStatus": null,
     "yearsExp": 2,
     "age": 23,
     "searchRank": 88
@@ -5659,7 +5681,7 @@
     "position": "TE",
     "team": "NYG",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 2,
     "age": 25,
     "searchRank": 144
@@ -5812,8 +5834,8 @@
     "name": "Xavier Legette",
     "position": "WR",
     "team": "CAR",
-    "status": "Active",
-    "injuryStatus": null,
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 2,
     "age": 25,
     "searchRank": 527
@@ -5835,7 +5857,7 @@
     "position": "WR",
     "team": "HOU",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2,
     "age": 24,
     "searchRank": 73
@@ -5879,7 +5901,7 @@
     "position": "WR",
     "team": "NYG",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2,
     "age": 23,
     "searchRank": 27
@@ -5978,7 +6000,7 @@
     "position": "RB",
     "team": "LAC",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Doubtful",
     "yearsExp": 2,
     "age": 25,
     "searchRank": 141
@@ -6011,7 +6033,7 @@
     "position": "WR",
     "team": "WAS",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 2,
     "age": 25,
     "searchRank": 620
@@ -6182,6 +6204,17 @@
     "searchRank": 209
   },
   {
+    "id": "11851",
+    "name": "Carter Bradley",
+    "position": "QB",
+    "team": "JAX",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 2,
+    "age": 26,
+    "searchRank": 278
+  },
+  {
     "id": "11895",
     "name": "Mason Tipton",
     "position": "WR",
@@ -6224,6 +6257,17 @@
     "yearsExp": 2,
     "age": 26,
     "searchRank": 543
+  },
+  {
+    "id": "11964",
+    "name": "Dayton Wade",
+    "position": "WR",
+    "team": "MIN",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 2,
+    "age": 26,
+    "searchRank": 469
   },
   {
     "id": "11994",
@@ -6411,17 +6455,6 @@
     "yearsExp": 1,
     "age": 23,
     "searchRank": 182
-  },
-  {
-    "id": "12457",
-    "name": "Jaydon Blue",
-    "position": "RB",
-    "team": "PHI",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 1,
-    "age": 22,
-    "searchRank": 189
   },
   {
     "id": "12460",
@@ -6616,7 +6649,7 @@
     "position": "QB",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 1,
     "age": 25,
     "searchRank": 604
@@ -6649,7 +6682,7 @@
     "position": "RB",
     "team": "JAX",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 23,
     "searchRank": 44
@@ -6770,7 +6803,7 @@
     "position": "WR",
     "team": "GB",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 23,
     "searchRank": 118
@@ -6813,8 +6846,8 @@
     "name": "Jalen Royals",
     "position": "WR",
     "team": "KC",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 1,
     "age": 23,
     "searchRank": 686
@@ -6825,7 +6858,7 @@
     "position": "TE",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 22,
     "searchRank": 63
@@ -6858,7 +6891,7 @@
     "position": "WR",
     "team": "LAC",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 24,
     "searchRank": 179
@@ -6869,7 +6902,7 @@
     "position": "QB",
     "team": "SEA",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 1,
     "age": 23,
     "searchRank": 497
@@ -7122,7 +7155,7 @@
     "position": "WR",
     "team": "TEN",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 24,
     "searchRank": 175
@@ -7199,7 +7232,7 @@
     "position": "WR",
     "team": "SF",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 24,
     "searchRank": 999
@@ -7430,7 +7463,7 @@
     "position": "QB",
     "team": "MIN",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 1,
     "age": 25,
     "searchRank": 499
@@ -7837,7 +7870,7 @@
     "position": "WR",
     "team": "MIN",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 24,
     "searchRank": 655
@@ -8035,7 +8068,7 @@
     "position": "QB",
     "team": "ARI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Doubtful",
     "yearsExp": 0,
     "age": 24,
     "searchRank": 287
@@ -8068,7 +8101,7 @@
     "position": "QB",
     "team": "LAR",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 23,
     "searchRank": 242
@@ -8090,7 +8123,7 @@
     "position": "RB",
     "team": "NO",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 22,
     "searchRank": 466
@@ -8112,7 +8145,7 @@
     "position": "WR",
     "team": "TEN",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 0,
     "age": 21,
     "searchRank": 61
@@ -8189,7 +8222,7 @@
     "position": "QB",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 22,
     "searchRank": 362
@@ -8266,7 +8299,7 @@
     "position": "WR",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 0,
     "age": 22,
     "searchRank": 111
@@ -8288,7 +8321,7 @@
     "position": "WR",
     "team": "WAS",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 22,
     "searchRank": 156
@@ -8332,7 +8365,7 @@
     "position": "QB",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 24,
     "searchRank": 523
@@ -8453,7 +8486,7 @@
     "position": "WR",
     "team": "ATL",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 22,
     "searchRank": 185
@@ -8541,7 +8574,7 @@
     "position": "QB",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 24,
     "searchRank": 647
@@ -8629,7 +8662,7 @@
     "position": "WR",
     "team": "CLE",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 0,
     "age": 22,
     "searchRank": 153
@@ -8706,7 +8739,7 @@
     "position": "WR",
     "team": "LAC",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "Questionable",
     "yearsExp": 0,
     "age": 23,
     "searchRank": 508
@@ -8739,7 +8772,7 @@
     "position": "TE",
     "team": "MIA",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 22,
     "searchRank": 482
@@ -8761,7 +8794,7 @@
     "position": "WR",
     "team": "BUF",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 24,
     "searchRank": 392
@@ -8783,7 +8816,7 @@
     "position": "QB",
     "team": "KC",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 24,
     "searchRank": 515
@@ -8871,7 +8904,7 @@
     "position": "QB",
     "team": "CAR",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 25,
     "searchRank": 692
@@ -8904,7 +8937,7 @@
     "position": "RB",
     "team": "WAS",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 24,
     "searchRank": 534
@@ -8959,7 +8992,7 @@
     "position": "RB",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 23,
     "searchRank": 488
@@ -8992,7 +9025,7 @@
     "position": "QB",
     "team": "ARI",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 25,
     "searchRank": 577
@@ -9113,7 +9146,7 @@
     "position": "WR",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 24,
     "searchRank": 636
@@ -9179,7 +9212,7 @@
     "position": "QB",
     "team": "WAS",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 23,
     "searchRank": 637
@@ -9190,7 +9223,7 @@
     "position": "TE",
     "team": "DEN",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 25,
     "searchRank": 629
@@ -9245,7 +9278,7 @@
     "position": "QB",
     "team": "ATL",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 22,
     "searchRank": 688

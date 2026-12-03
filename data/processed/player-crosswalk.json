@@ -731,7 +731,7 @@
     "sleeperId": "4464",
     "name": "Nick Mullens",
     "position": "QB",
-    "team": "JAX",
+    "team": "SEA",
     "fantasyProsId": 16726,
     "gsisId": "00-0033319"
   },
@@ -766,6 +766,14 @@
     "team": "BAL",
     "fantasyProsId": null,
     "gsisId": null
+  },
+  {
+    "sleeperId": "4718",
+    "name": "Dare Ogunbowale",
+    "position": "RB",
+    "team": "HOU",
+    "fantasyProsId": 16879,
+    "gsisId": "00-0033854"
   },
   {
     "sleeperId": "4744",
@@ -966,6 +974,14 @@
     "team": "DEN",
     "fantasyProsId": 17253,
     "gsisId": "00-0034348"
+  },
+  {
+    "sleeperId": "5086",
+    "name": "Marquez Valdes-Scantling",
+    "position": "WR",
+    "team": "DAL",
+    "fantasyProsId": 17528,
+    "gsisId": "00-0034272"
   },
   {
     "sleeperId": "5095",
@@ -1480,6 +1496,14 @@
     "gsisId": "00-0035358"
   },
   {
+    "sleeperId": "6659",
+    "name": "Craig Reynolds",
+    "position": "RB",
+    "team": "TB",
+    "fantasyProsId": 19074,
+    "gsisId": "00-0035567"
+  },
+  {
     "sleeperId": "6677",
     "name": "Joe Forson",
     "position": "WR",
@@ -1608,12 +1632,12 @@
     "gsisId": "00-0036290"
   },
   {
-    "sleeperId": "6847",
-    "name": "Devin Duvernay",
-    "position": "WR",
-    "team": "ARI",
-    "fantasyProsId": 19270,
-    "gsisId": "00-0036331"
+    "sleeperId": "6828",
+    "name": "AJ Dillon",
+    "position": "RB",
+    "team": "PHI",
+    "fantasyProsId": 19358,
+    "gsisId": "00-0036265"
   },
   {
     "sleeperId": "6850",
@@ -1952,14 +1976,6 @@
     "gsisId": "00-0036970"
   },
   {
-    "sleeperId": "7561",
-    "name": "Elijah Mitchell",
-    "position": "RB",
-    "team": "PHI",
-    "fantasyProsId": 22813,
-    "gsisId": "00-0036567"
-  },
-  {
     "sleeperId": "7562",
     "name": "Tutu Atwell",
     "position": "WR",
@@ -2080,12 +2096,12 @@
     "gsisId": "00-0036980"
   },
   {
-    "sleeperId": "7597",
-    "name": "Kenny Yeboah",
-    "position": "TE",
+    "sleeperId": "7599",
+    "name": "Jermar Jefferson",
+    "position": "RB",
     "team": "ARI",
-    "fantasyProsId": 22815,
-    "gsisId": "00-0036510"
+    "fantasyProsId": 20088,
+    "gsisId": "00-0036670"
   },
   {
     "sleeperId": "7600",
@@ -3160,6 +3176,14 @@
     "gsisId": "00-0038543"
   },
   {
+    "sleeperId": "9489",
+    "name": "Justin Shorter",
+    "position": "WR",
+    "team": "PHI",
+    "fantasyProsId": 24083,
+    "gsisId": "00-0038590"
+  },
+  {
     "sleeperId": "9490",
     "name": "Tyler Scott",
     "position": "WR",
@@ -3702,14 +3726,6 @@
     "team": "CHI",
     "fantasyProsId": 25321,
     "gsisId": "00-0038416"
-  },
-  {
-    "sleeperId": "11257",
-    "name": "Shedrick Jackson",
-    "position": "WR",
-    "team": "ARI",
-    "fantasyProsId": 25709,
-    "gsisId": "00-0038891"
   },
   {
     "sleeperId": "11261",
@@ -4496,6 +4512,14 @@
     "gsisId": "00-0039424"
   },
   {
+    "sleeperId": "11851",
+    "name": "Carter Bradley",
+    "position": "QB",
+    "team": "JAX",
+    "fantasyProsId": 26384,
+    "gsisId": "00-0039534"
+  },
+  {
     "sleeperId": "11895",
     "name": "Mason Tipton",
     "position": "WR",
@@ -4526,6 +4550,14 @@
     "team": "HOU",
     "fantasyProsId": 26588,
     "gsisId": "00-0039650"
+  },
+  {
+    "sleeperId": "11964",
+    "name": "Dayton Wade",
+    "position": "WR",
+    "team": "MIN",
+    "fantasyProsId": 26406,
+    "gsisId": "00-0039259"
   },
   {
     "sleeperId": "11994",
@@ -4662,14 +4694,6 @@
     "team": "KC",
     "fantasyProsId": 27259,
     "gsisId": "00-0040078"
-  },
-  {
-    "sleeperId": "12457",
-    "name": "Jaydon Blue",
-    "position": "RB",
-    "team": "PHI",
-    "fantasyProsId": 24344,
-    "gsisId": "00-0040586"
   },
   {
     "sleeperId": "12460",
