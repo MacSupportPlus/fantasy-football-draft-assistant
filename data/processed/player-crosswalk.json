@@ -1600,14 +1600,6 @@
     "gsisId": "00-0036264"
   },
   {
-    "sleeperId": "6806",
-    "name": "J.K. Dobbins",
-    "position": "RB",
-    "team": "DEN",
-    "fantasyProsId": 19245,
-    "gsisId": "00-0036158"
-  },
-  {
     "sleeperId": "6813",
     "name": "Jonathan Taylor",
     "position": "RB",
@@ -1633,7 +1625,7 @@
   },
   {
     "sleeperId": "6828",
-    "name": "AJ Dillon",
+    "name": "A.J. Dillon",
     "position": "RB",
     "team": "PHI",
     "fantasyProsId": 19358,
@@ -3632,14 +3624,6 @@
     "gsisId": "00-0038905"
   },
   {
-    "sleeperId": "11065",
-    "name": "Adrian Martinez",
-    "position": "QB",
-    "team": "SEA",
-    "fantasyProsId": 23040,
-    "gsisId": "00-0038658"
-  },
-  {
     "sleeperId": "11068",
     "name": "Mitch Tinsley",
     "position": "WR",
@@ -4694,6 +4678,14 @@
     "team": "KC",
     "fantasyProsId": 27259,
     "gsisId": "00-0040078"
+  },
+  {
+    "sleeperId": "12457",
+    "name": "Jaydon Blue",
+    "position": "RB",
+    "team": "PHI",
+    "fantasyProsId": 24344,
+    "gsisId": "00-0040586"
   },
   {
     "sleeperId": "12460",
@@ -6972,14 +6964,6 @@
     "name": "Patrick Gurd",
     "position": "TE",
     "team": "LV",
-    "fantasyProsId": null,
-    "gsisId": null
-  },
-  {
-    "sleeperId": "13923",
-    "name": "Joshua Pitsenberger",
-    "position": "RB",
-    "team": "HOU",
     "fantasyProsId": null,
     "gsisId": null
   },
