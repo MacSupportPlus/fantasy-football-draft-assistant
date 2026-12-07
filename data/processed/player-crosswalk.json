@@ -1600,6 +1600,14 @@
     "gsisId": "00-0036264"
   },
   {
+    "sleeperId": "6806",
+    "name": "J.K. Dobbins",
+    "position": "RB",
+    "team": "JAX",
+    "fantasyProsId": 19245,
+    "gsisId": "00-0036158"
+  },
+  {
     "sleeperId": "6813",
     "name": "Jonathan Taylor",
     "position": "RB",
@@ -1630,6 +1638,14 @@
     "team": "PHI",
     "fantasyProsId": 19358,
     "gsisId": "00-0036265"
+  },
+  {
+    "sleeperId": "6847",
+    "name": "Devin Duvernay",
+    "position": "WR",
+    "team": "BAL",
+    "fantasyProsId": 19270,
+    "gsisId": "00-0036331"
   },
   {
     "sleeperId": "6850",
@@ -4518,6 +4534,14 @@
     "team": "MIN",
     "fantasyProsId": 26423,
     "gsisId": "00-0039710"
+  },
+  {
+    "sleeperId": "11931",
+    "name": "Austin Reed",
+    "position": "QB",
+    "team": "BAL",
+    "fantasyProsId": 26383,
+    "gsisId": "00-0039464"
   },
   {
     "sleeperId": "11942",

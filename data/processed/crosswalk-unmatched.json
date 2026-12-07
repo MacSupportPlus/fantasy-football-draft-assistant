@@ -1,13 +1,6 @@
 [
   {
     "source": "fantasypros",
-    "name": "J.K. Dobbins",
-    "position": "RB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Jauan Jennings",
     "position": "WR",
     "team": "FA",
@@ -270,13 +263,6 @@
     "name": "Riley Nowakowski",
     "position": "TE",
     "team": "PIT",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Devin Duvernay",
-    "position": "WR",
-    "team": "FA",
     "reason": "no-name-match"
   },
   {
@@ -3116,13 +3102,6 @@
   },
   {
     "source": "nflverse",
-    "name": "J.K. Dobbins",
-    "position": "RB",
-    "team": "LAC",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
     "name": "Mason Kinsey",
     "position": "WR",
     "team": "TEN",
@@ -3259,13 +3238,6 @@
     "name": "Ashtyn Davis",
     "position": "SS",
     "team": "NYJ",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Devin Duvernay",
-    "position": "WR",
-    "team": "JAX",
     "reason": "no-name-match"
   },
   {
