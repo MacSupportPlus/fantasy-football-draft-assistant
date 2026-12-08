@@ -605,6 +605,17 @@
     "searchRank": 9999999
   },
   {
+    "id": "3357",
+    "name": "Brandon Allen",
+    "position": "QB",
+    "team": "NE",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 10,
+    "age": 34,
+    "searchRank": 332
+  },
+  {
     "id": "3451",
     "name": "Ka'imi Fairbairn",
     "position": "K",
@@ -1006,7 +1017,7 @@
     "position": "QB",
     "team": "SEA",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 9,
     "age": 31,
     "searchRank": 570
@@ -2557,7 +2568,7 @@
     "position": "RB",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6,
     "age": 29,
     "searchRank": 625
@@ -2891,17 +2902,6 @@
     "yearsExp": 5,
     "age": 26,
     "searchRank": 563
-  },
-  {
-    "id": "7599",
-    "name": "Jermar Jefferson",
-    "position": "RB",
-    "team": "ARI",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 5,
-    "age": 26,
-    "searchRank": 272
   },
   {
     "id": "7600",
@@ -4152,7 +4152,7 @@
     "position": "TE",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 4,
     "age": 28,
     "searchRank": 681
@@ -4449,9 +4449,9 @@
     "position": "WR",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
-    "age": 25,
+    "age": 26,
     "searchRank": 484
   },
   {
@@ -6468,17 +6468,6 @@
     "searchRank": 182
   },
   {
-    "id": "12457",
-    "name": "Jaydon Blue",
-    "position": "RB",
-    "team": "PHI",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 1,
-    "age": 22,
-    "searchRank": 189
-  },
-  {
     "id": "12460",
     "name": "Antwane Wells Jr.",
     "position": "WR",
@@ -7555,6 +7544,17 @@
     "yearsExp": 1,
     "age": 23,
     "searchRank": 615
+  },
+  {
+    "id": "12826",
+    "name": "Ulysses Bentley IV",
+    "position": "RB",
+    "team": "CLE",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 1,
+    "age": 25,
+    "searchRank": 644
   },
   {
     "id": "12829",
@@ -9058,7 +9058,7 @@
     "position": "TE",
     "team": "MIA",
     "status": "Active",
-    "injuryStatus": "Out",
+    "injuryStatus": "IR",
     "yearsExp": 0,
     "age": 24,
     "searchRank": 669

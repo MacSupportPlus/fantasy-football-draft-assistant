@@ -440,6 +440,14 @@
     "gsisId": "00-0033112"
   },
   {
+    "sleeperId": "3357",
+    "name": "Brandon Allen",
+    "position": "QB",
+    "team": "NE",
+    "fantasyProsId": 15745,
+    "gsisId": "00-0032434"
+  },
+  {
     "sleeperId": "3451",
     "name": "Ka'imi Fairbairn",
     "position": "K",
@@ -2102,14 +2110,6 @@
     "team": "PHI",
     "fantasyProsId": 20114,
     "gsisId": "00-0036980"
-  },
-  {
-    "sleeperId": "7599",
-    "name": "Jermar Jefferson",
-    "position": "RB",
-    "team": "ARI",
-    "fantasyProsId": 20088,
-    "gsisId": "00-0036670"
   },
   {
     "sleeperId": "7600",
@@ -4704,14 +4704,6 @@
     "gsisId": "00-0040078"
   },
   {
-    "sleeperId": "12457",
-    "name": "Jaydon Blue",
-    "position": "RB",
-    "team": "PHI",
-    "fantasyProsId": 24344,
-    "gsisId": "00-0040586"
-  },
-  {
     "sleeperId": "12460",
     "name": "Antwane Wells Jr.",
     "position": "WR",
@@ -5494,6 +5486,14 @@
     "team": "KC",
     "fantasyProsId": 22924,
     "gsisId": "00-0040081"
+  },
+  {
+    "sleeperId": "12826",
+    "name": "Ulysses Bentley IV",
+    "position": "RB",
+    "team": "CLE",
+    "fantasyProsId": 23112,
+    "gsisId": "00-0040476"
   },
   {
     "sleeperId": "12829",

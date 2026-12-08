@@ -57,6 +57,13 @@
   },
   {
     "source": "fantasypros",
+    "name": "Jaydon Blue",
+    "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
     "name": "Jarquez Hunter",
     "position": "RB",
     "team": "FA",
@@ -331,6 +338,13 @@
   {
     "source": "fantasypros",
     "name": "Raheem Blackshear",
+    "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Jermar Jefferson",
     "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
@@ -918,13 +932,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Brandon Allen",
-    "position": "QB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Nelson Agholor",
     "position": "WR",
     "team": "FA",
@@ -1053,13 +1060,6 @@
     "source": "fantasypros",
     "name": "Anthony Schwartz",
     "position": "WR",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Ulysses Bentley IV",
-    "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -1859,13 +1859,6 @@
     "name": "Duke Johnson",
     "position": "RB",
     "team": "BUF",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Brandon Allen",
-    "position": "QB",
-    "team": "SF",
     "reason": "no-name-match"
   },
   {
@@ -4372,6 +4365,13 @@
     "name": "Zach Davidson",
     "position": "TE",
     "team": "BUF",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
+    "name": "Jermar Jefferson",
+    "position": "RB",
+    "team": "DET",
     "reason": "no-name-match"
   },
   {
