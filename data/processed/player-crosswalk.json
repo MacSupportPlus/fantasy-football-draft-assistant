@@ -512,6 +512,14 @@
     "gsisId": "00-0033537"
   },
   {
+    "sleeperId": "4018",
+    "name": "Joe Mixon",
+    "position": "RB",
+    "team": "SEA",
+    "fantasyProsId": 16420,
+    "gsisId": "00-0033897"
+  },
+  {
     "sleeperId": "4033",
     "name": "David Njoku",
     "position": "TE",
@@ -1992,6 +2000,14 @@
     "gsisId": "00-0036970"
   },
   {
+    "sleeperId": "7559",
+    "name": "Ihmir Smith-Marsette",
+    "position": "WR",
+    "team": "BAL",
+    "fantasyProsId": 20116,
+    "gsisId": "00-0036635"
+  },
+  {
     "sleeperId": "7562",
     "name": "Tutu Atwell",
     "position": "WR",
@@ -3184,14 +3200,6 @@
     "gsisId": "00-0038543"
   },
   {
-    "sleeperId": "9489",
-    "name": "Justin Shorter",
-    "position": "WR",
-    "team": "PHI",
-    "fantasyProsId": 24083,
-    "gsisId": "00-0038590"
-  },
-  {
     "sleeperId": "9490",
     "name": "Tyler Scott",
     "position": "WR",
@@ -4054,6 +4062,14 @@
     "team": "GB",
     "fantasyProsId": 23118,
     "gsisId": "00-0039811"
+  },
+  {
+    "sleeperId": "11582",
+    "name": "Carson Steele",
+    "position": "RB",
+    "team": "PHI",
+    "fantasyProsId": 26372,
+    "gsisId": "00-0039325"
   },
   {
     "sleeperId": "11583",
@@ -5712,6 +5728,14 @@
     "gsisId": null
   },
   {
+    "sleeperId": "13034",
+    "name": "Tyrone Broden",
+    "position": "WR",
+    "team": "SEA",
+    "fantasyProsId": null,
+    "gsisId": null
+  },
+  {
     "sleeperId": "13042",
     "name": "Xavier Guillory",
     "position": "WR",
@@ -5830,6 +5854,14 @@
     "team": "PIT",
     "fantasyProsId": 27911,
     "gsisId": "00-0040618"
+  },
+  {
+    "sleeperId": "13208",
+    "name": "Kyrese Rowan",
+    "position": "WR",
+    "team": "NO",
+    "fantasyProsId": null,
+    "gsisId": null
   },
   {
     "sleeperId": "13210",
@@ -6784,6 +6816,14 @@
     "gsisId": "00-0041342"
   },
   {
+    "sleeperId": "13630",
+    "name": "Evan Svoboda",
+    "position": "TE",
+    "team": "NO",
+    "fantasyProsId": 28528,
+    "gsisId": null
+  },
+  {
     "sleeperId": "13645",
     "name": "Michael Wortham",
     "position": "WR",
@@ -6904,14 +6944,6 @@
     "gsisId": null
   },
   {
-    "sleeperId": "13806",
-    "name": "Matt Lauter",
-    "position": "TE",
-    "team": "NO",
-    "fantasyProsId": null,
-    "gsisId": null
-  },
-  {
     "sleeperId": "13825",
     "name": "Malik McClain",
     "position": "WR",
@@ -6957,6 +6989,14 @@
     "position": "TE",
     "team": "WAS",
     "fantasyProsId": 28722,
+    "gsisId": null
+  },
+  {
+    "sleeperId": "13879",
+    "name": "Jameson Geers",
+    "position": "TE",
+    "team": "MIA",
+    "fantasyProsId": 28263,
     "gsisId": null
   },
   {
@@ -7054,6 +7094,14 @@
     "team": "MIA",
     "fantasyProsId": null,
     "gsisId": "00-0041436"
+  },
+  {
+    "sleeperId": "14058",
+    "name": "Malick Meiga",
+    "position": "WR",
+    "team": "MIA",
+    "fantasyProsId": null,
+    "gsisId": null
   },
   {
     "sleeperId": "HOU",
