@@ -1232,14 +1232,6 @@
     "gsisId": "00-0035659"
   },
   {
-    "sleeperId": "5938",
-    "name": "Lil'Jordan Humphrey",
-    "position": "WR",
-    "team": "DEN",
-    "fantasyProsId": 18590,
-    "gsisId": "00-0035406"
-  },
-  {
     "sleeperId": "5947",
     "name": "Jakobi Meyers",
     "position": "WR",
@@ -5533,7 +5525,7 @@
     "position": "WR",
     "team": "HOU",
     "fantasyProsId": 27485,
-    "gsisId": null
+    "gsisId": "00-0040049"
   },
   {
     "sleeperId": "12860",
@@ -7060,8 +7052,8 @@
     "name": "Nick DeGennaro",
     "position": "WR",
     "team": "WAS",
-    "fantasyProsId": null,
-    "gsisId": null
+    "fantasyProsId": 28821,
+    "gsisId": "00-0041317"
   },
   {
     "sleeperId": "13964",
