@@ -253,13 +253,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Lil'Jordan Humphrey",
-    "position": "WR",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Elijah Mitchell",
     "position": "RB",
     "team": "FA",
@@ -2804,13 +2797,6 @@
     "name": "Stanley Morgan",
     "position": "WR",
     "team": "CIN",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Lil'Jordan Humphrey",
-    "position": "WR",
-    "team": "DEN",
     "reason": "no-name-match"
   },
   {

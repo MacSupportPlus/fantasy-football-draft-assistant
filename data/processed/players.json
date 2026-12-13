@@ -390,7 +390,7 @@
     "position": "WR",
     "team": "DET",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 11,
     "age": 33,
     "searchRank": 287
@@ -1050,7 +1050,7 @@
     "position": "TE",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 9,
     "age": 32,
     "searchRank": 619
@@ -1694,12 +1694,23 @@
     "searchRank": 55
   },
   {
+    "id": "5938",
+    "name": "Lil'Jordan Humphrey",
+    "position": "WR",
+    "team": "DEN",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 7,
+    "age": 28,
+    "searchRank": 630
+  },
+  {
     "id": "5947",
     "name": "Jakobi Meyers",
     "position": "WR",
     "team": "JAX",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 7,
     "age": 30,
     "searchRank": 77
@@ -2678,7 +2689,7 @@
     "position": "TE",
     "team": "JAX",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5,
     "age": 27,
     "searchRank": 550
@@ -3788,8 +3799,8 @@
     "name": "Isiah Pacheco",
     "position": "RB",
     "team": "DET",
-    "status": "Inactive",
-    "injuryStatus": "IR",
+    "status": "Active",
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 27,
     "searchRank": 151
@@ -4239,8 +4250,8 @@
     "name": "Tank Bigsby",
     "position": "RB",
     "team": "PHI",
-    "status": "Inactive",
-    "injuryStatus": "IR",
+    "status": "Active",
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 24,
     "searchRank": 147
@@ -4372,7 +4383,7 @@
     "position": "WR",
     "team": "JAX",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 3,
     "age": 24,
     "searchRank": 68
@@ -5749,7 +5760,7 @@
     "status": "Active",
     "injuryStatus": "Questionable",
     "yearsExp": 2,
-    "age": 23,
+    "age": 24,
     "searchRank": 19
   },
   {
@@ -6054,8 +6065,8 @@
     "name": "Luke McCaffrey",
     "position": "WR",
     "team": "WAS",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 2,
     "age": 25,
     "searchRank": 620
@@ -6087,8 +6098,8 @@
     "name": "Tyrone Tracy Jr.",
     "position": "RB",
     "team": "NYG",
-    "status": "Inactive",
-    "injuryStatus": "IR",
+    "status": "Active",
+    "injuryStatus": "Questionable",
     "yearsExp": 2,
     "age": 27,
     "searchRank": 110
@@ -6937,7 +6948,7 @@
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 1,
-    "age": 23,
+    "age": 24,
     "searchRank": 497
   },
   {
@@ -9069,7 +9080,7 @@
     "position": "RB",
     "team": "IND",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 25,
     "searchRank": 375
@@ -9181,7 +9192,7 @@
     "status": "Active",
     "injuryStatus": "Out",
     "yearsExp": 0,
-    "age": 24,
+    "age": 25,
     "searchRank": 610
   },
   {
