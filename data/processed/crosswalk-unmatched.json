@@ -197,6 +197,13 @@
   },
   {
     "source": "fantasypros",
+    "name": "Theo Wease Jr.",
+    "position": "WR",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
     "name": "Jermaine Burton",
     "position": "WR",
     "team": "FA",
@@ -352,6 +359,13 @@
   {
     "source": "fantasypros",
     "name": "Avery Williams",
+    "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Gregory Desrosiers Jr.",
     "position": "RB",
     "team": "FA",
     "reason": "no-name-match"

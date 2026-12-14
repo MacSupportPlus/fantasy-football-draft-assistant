@@ -5536,14 +5536,6 @@
     "gsisId": "00-0040049"
   },
   {
-    "sleeperId": "12860",
-    "name": "Theo Wease Jr.",
-    "position": "WR",
-    "team": "LAC",
-    "fantasyProsId": 27222,
-    "gsisId": "00-0040311"
-  },
-  {
     "sleeperId": "12863",
     "name": "Andrew Armstrong",
     "position": "WR",
@@ -6805,14 +6797,6 @@
     "position": "QB",
     "team": "ATL",
     "fantasyProsId": 28428,
-    "gsisId": null
-  },
-  {
-    "sleeperId": "13603",
-    "name": "Gregory Desrosiers Jr.",
-    "position": "RB",
-    "team": "NYG",
-    "fantasyProsId": 28510,
     "gsisId": null
   },
   {

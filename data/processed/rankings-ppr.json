@@ -379,7 +379,7 @@
     "rankMin": 11,
     "rankMax": 56,
     "rankStd": 3.73,
-    "ownedPct": 99.5,
+    "ownedPct": 99.6,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -395,7 +395,7 @@
     "rankMin": 7,
     "rankMax": 53,
     "rankStd": 8.03,
-    "ownedPct": 93,
+    "ownedPct": 93.1,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -411,7 +411,7 @@
     "rankMin": 9,
     "rankMax": 91,
     "rankStd": 11.59,
-    "ownedPct": 95,
+    "ownedPct": 95.1,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -475,7 +475,7 @@
     "rankMin": 20,
     "rankMax": 74,
     "rankStd": 10.17,
-    "ownedPct": 69.9,
+    "ownedPct": 69.5,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -491,7 +491,7 @@
     "rankMin": 16,
     "rankMax": 112,
     "rankStd": 15.63,
-    "ownedPct": 88.5,
+    "ownedPct": 88.4,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -539,7 +539,7 @@
     "rankMin": 11,
     "rankMax": 69,
     "rankStd": 8.64,
-    "ownedPct": 86.6,
+    "ownedPct": 87,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -571,7 +571,7 @@
     "rankMin": 26,
     "rankMax": 71,
     "rankStd": 11.51,
-    "ownedPct": 62.7,
+    "ownedPct": 62.3,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -667,7 +667,7 @@
     "rankMin": 14,
     "rankMax": 116,
     "rankStd": 9.26,
-    "ownedPct": 90.3,
+    "ownedPct": 90.2,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -731,7 +731,7 @@
     "rankMin": 20,
     "rankMax": 100,
     "rankStd": 9.99,
-    "ownedPct": 95.2,
+    "ownedPct": 95.3,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -795,7 +795,7 @@
     "rankMin": 22,
     "rankMax": 144,
     "rankStd": 15.11,
-    "ownedPct": 93,
+    "ownedPct": 93.1,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -923,7 +923,7 @@
     "rankMin": 34,
     "rankMax": 117,
     "rankStd": 9.19,
-    "ownedPct": 78.1,
+    "ownedPct": 77.4,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -939,7 +939,7 @@
     "rankMin": 27,
     "rankMax": 113,
     "rankStd": 17.59,
-    "ownedPct": 90.3,
+    "ownedPct": 90.6,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -955,7 +955,7 @@
     "rankMin": 34,
     "rankMax": 84,
     "rankStd": 9.12,
-    "ownedPct": 91.1,
+    "ownedPct": 90.8,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -987,7 +987,7 @@
     "rankMin": 40,
     "rankMax": 110,
     "rankStd": 10.17,
-    "ownedPct": 91.3,
+    "ownedPct": 91.4,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -1019,7 +1019,7 @@
     "rankMin": 39,
     "rankMax": 135,
     "rankStd": 11.59,
-    "ownedPct": 63.2,
+    "ownedPct": 62.9,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -1035,7 +1035,7 @@
     "rankMin": 40,
     "rankMax": 102,
     "rankStd": 11.22,
-    "ownedPct": 94.6,
+    "ownedPct": 94.7,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -1099,7 +1099,7 @@
     "rankMin": 30,
     "rankMax": 113,
     "rankStd": 13.79,
-    "ownedPct": 37.3,
+    "ownedPct": 37.6,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -1195,7 +1195,7 @@
     "rankMin": 46,
     "rankMax": 131,
     "rankStd": 12.73,
-    "ownedPct": 71.7,
+    "ownedPct": 71.2,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -1227,7 +1227,7 @@
     "rankMin": 35,
     "rankMax": 177,
     "rankStd": 13.48,
-    "ownedPct": 39.7,
+    "ownedPct": 39.8,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -1307,7 +1307,7 @@
     "rankMin": 61,
     "rankMax": 145,
     "rankStd": 12.47,
-    "ownedPct": 69.6,
+    "ownedPct": 69.3,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -1339,7 +1339,7 @@
     "rankMin": 49,
     "rankMax": 140,
     "rankStd": 15.65,
-    "ownedPct": 81.8,
+    "ownedPct": 82.1,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -1355,7 +1355,7 @@
     "rankMin": 36,
     "rankMax": 149,
     "rankStd": 17.38,
-    "ownedPct": 33.4,
+    "ownedPct": 33.5,
     "byeWeek": 14,
     "scoring": "PPR"
   },
@@ -1371,7 +1371,7 @@
     "rankMin": 49,
     "rankMax": 126,
     "rankStd": 14.87,
-    "ownedPct": 49.6,
+    "ownedPct": 49.2,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -1403,7 +1403,7 @@
     "rankMin": 50,
     "rankMax": 238,
     "rankStd": 24.31,
-    "ownedPct": 27.4,
+    "ownedPct": 27.3,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -1451,7 +1451,7 @@
     "rankMin": 55,
     "rankMax": 145,
     "rankStd": 16.38,
-    "ownedPct": 62.6,
+    "ownedPct": 62.8,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -1467,7 +1467,7 @@
     "rankMin": 61,
     "rankMax": 145,
     "rankStd": 14.5,
-    "ownedPct": 39.7,
+    "ownedPct": 39.6,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -1515,7 +1515,7 @@
     "rankMin": 50,
     "rankMax": 143,
     "rankStd": 16.28,
-    "ownedPct": 98.2,
+    "ownedPct": 98.1,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -1531,7 +1531,7 @@
     "rankMin": 57,
     "rankMax": 119,
     "rankStd": 10.19,
-    "ownedPct": 70.7,
+    "ownedPct": 70.6,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -1563,7 +1563,7 @@
     "rankMin": 57,
     "rankMax": 144,
     "rankStd": 16.41,
-    "ownedPct": 95.2,
+    "ownedPct": 95.3,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -1595,7 +1595,7 @@
     "rankMin": 55,
     "rankMax": 162,
     "rankStd": 16.96,
-    "ownedPct": 16.4,
+    "ownedPct": 16.5,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -1659,7 +1659,7 @@
     "rankMin": 52,
     "rankMax": 129,
     "rankStd": 12.03,
-    "ownedPct": 76.1,
+    "ownedPct": 76,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -1675,7 +1675,7 @@
     "rankMin": 64,
     "rankMax": 163,
     "rankStd": 16.32,
-    "ownedPct": 62.1,
+    "ownedPct": 61.8,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -1691,7 +1691,7 @@
     "rankMin": 78,
     "rankMax": 152,
     "rankStd": 16.12,
-    "ownedPct": 89.2,
+    "ownedPct": 89.6,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -1771,7 +1771,7 @@
     "rankMin": 61,
     "rankMax": 157,
     "rankStd": 18.45,
-    "ownedPct": 68.3,
+    "ownedPct": 68,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -1915,7 +1915,7 @@
     "rankMin": 77,
     "rankMax": 182,
     "rankStd": 14.61,
-    "ownedPct": 78.5,
+    "ownedPct": 79,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -1995,7 +1995,7 @@
     "rankMin": 79,
     "rankMax": 169,
     "rankStd": 10.81,
-    "ownedPct": 43.8,
+    "ownedPct": 43.4,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -2011,7 +2011,7 @@
     "rankMin": 88,
     "rankMax": 210,
     "rankStd": 15.44,
-    "ownedPct": 34.7,
+    "ownedPct": 34.4,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -2027,7 +2027,7 @@
     "rankMin": 82,
     "rankMax": 205,
     "rankStd": 16.81,
-    "ownedPct": 84.2,
+    "ownedPct": 84.1,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -2091,7 +2091,7 @@
     "rankMin": 83,
     "rankMax": 221,
     "rankStd": 16.31,
-    "ownedPct": 46.4,
+    "ownedPct": 46.3,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -2107,7 +2107,7 @@
     "rankMin": 93,
     "rankMax": 189,
     "rankStd": 14.5,
-    "ownedPct": 73.3,
+    "ownedPct": 74.2,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -2155,7 +2155,7 @@
     "rankMin": 86,
     "rankMax": 237,
     "rankStd": 17.87,
-    "ownedPct": 43.6,
+    "ownedPct": 43.1,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -2187,7 +2187,7 @@
     "rankMin": 113,
     "rankMax": 212,
     "rankStd": 13.04,
-    "ownedPct": 33.4,
+    "ownedPct": 33.1,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -2283,7 +2283,7 @@
     "rankMin": 84,
     "rankMax": 233,
     "rankStd": 20.09,
-    "ownedPct": 41.5,
+    "ownedPct": 46.1,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -2379,7 +2379,7 @@
     "rankMin": 94,
     "rankMax": 293,
     "rankStd": 27.5,
-    "ownedPct": 49.4,
+    "ownedPct": 50,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -2395,7 +2395,7 @@
     "rankMin": 111,
     "rankMax": 236,
     "rankStd": 22.66,
-    "ownedPct": 60.3,
+    "ownedPct": 60.6,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -2411,7 +2411,7 @@
     "rankMin": 97,
     "rankMax": 236,
     "rankStd": 25.87,
-    "ownedPct": 37.9,
+    "ownedPct": 38.1,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -2427,7 +2427,7 @@
     "rankMin": 129,
     "rankMax": 276,
     "rankStd": 27.59,
-    "ownedPct": 57.8,
+    "ownedPct": 58.3,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -2459,7 +2459,7 @@
     "rankMin": 138,
     "rankMax": 186,
     "rankStd": 6.63,
-    "ownedPct": 82.8,
+    "ownedPct": 82.6,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -2539,7 +2539,7 @@
     "rankMin": 129,
     "rankMax": 326,
     "rankStd": 26.83,
-    "ownedPct": 77.4,
+    "ownedPct": 77.7,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -2571,7 +2571,7 @@
     "rankMin": 126,
     "rankMax": 269,
     "rankStd": 24.36,
-    "ownedPct": 42.3,
+    "ownedPct": 42,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -2635,7 +2635,7 @@
     "rankMin": 148,
     "rankMax": 209,
     "rankStd": 7.91,
-    "ownedPct": 94.6,
+    "ownedPct": 94.7,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -2651,7 +2651,7 @@
     "rankMin": 132,
     "rankMax": 364,
     "rankStd": 34.12,
-    "ownedPct": 87.5,
+    "ownedPct": 87.1,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -2683,7 +2683,7 @@
     "rankMin": 122,
     "rankMax": 278,
     "rankStd": 27.98,
-    "ownedPct": 69.5,
+    "ownedPct": 69.4,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -2763,7 +2763,7 @@
     "rankMin": 86,
     "rankMax": 338,
     "rankStd": 42.5,
-    "ownedPct": 12.1,
+    "ownedPct": 11.8,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -2779,7 +2779,7 @@
     "rankMin": 73,
     "rankMax": 295,
     "rankStd": 30.76,
-    "ownedPct": 82.4,
+    "ownedPct": 82,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -2827,7 +2827,7 @@
     "rankMin": 82,
     "rankMax": 396,
     "rankStd": 48.84,
-    "ownedPct": 52.7,
+    "ownedPct": 52.9,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -2843,7 +2843,7 @@
     "rankMin": 133,
     "rankMax": 329,
     "rankStd": 26.1,
-    "ownedPct": 39.7,
+    "ownedPct": 39.4,
     "byeWeek": 14,
     "scoring": "PPR"
   },
@@ -2875,7 +2875,7 @@
     "rankMin": 123,
     "rankMax": 302,
     "rankStd": 30.95,
-    "ownedPct": 47,
+    "ownedPct": 47.3,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -2891,7 +2891,7 @@
     "rankMin": 124,
     "rankMax": 198,
     "rankStd": 7.08,
-    "ownedPct": 87.9,
+    "ownedPct": 87.5,
     "byeWeek": 14,
     "scoring": "PPR"
   },
@@ -2907,7 +2907,7 @@
     "rankMin": 100,
     "rankMax": 296,
     "rankStd": 32.32,
-    "ownedPct": 25.4,
+    "ownedPct": 25.2,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -2923,7 +2923,7 @@
     "rankMin": 115,
     "rankMax": 293,
     "rankStd": 26.45,
-    "ownedPct": 41.9,
+    "ownedPct": 42.3,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -3019,7 +3019,7 @@
     "rankMin": 155,
     "rankMax": 280,
     "rankStd": 13.87,
-    "ownedPct": 77.2,
+    "ownedPct": 77.6,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -3067,7 +3067,7 @@
     "rankMin": 131,
     "rankMax": 268,
     "rankStd": 26.91,
-    "ownedPct": 31.4,
+    "ownedPct": 31.3,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -3083,7 +3083,7 @@
     "rankMin": 129,
     "rankMax": 341,
     "rankStd": 39.52,
-    "ownedPct": 19.3,
+    "ownedPct": 19.4,
     "byeWeek": null,
     "scoring": "PPR"
   },
@@ -3115,7 +3115,7 @@
     "rankMin": 112,
     "rankMax": 295,
     "rankStd": 39.56,
-    "ownedPct": 10,
+    "ownedPct": 10.1,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -3147,7 +3147,7 @@
     "rankMin": 169,
     "rankMax": 253,
     "rankStd": 8.25,
-    "ownedPct": 53.6,
+    "ownedPct": 54,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -3195,7 +3195,7 @@
     "rankMin": 137,
     "rankMax": 311,
     "rankStd": 31.02,
-    "ownedPct": 2.5,
+    "ownedPct": 2.6,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -3211,7 +3211,7 @@
     "rankMin": 175,
     "rankMax": 282,
     "rankStd": 12.23,
-    "ownedPct": 34.8,
+    "ownedPct": 35.2,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -3243,7 +3243,7 @@
     "rankMin": 142,
     "rankMax": 298,
     "rankStd": 23.63,
-    "ownedPct": 3.8,
+    "ownedPct": 3.7,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -3259,7 +3259,7 @@
     "rankMin": 161,
     "rankMax": 280,
     "rankStd": 17.82,
-    "ownedPct": 44.8,
+    "ownedPct": 44.9,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -3323,7 +3323,7 @@
     "rankMin": 183,
     "rankMax": 333,
     "rankStd": 18.89,
-    "ownedPct": 14.9,
+    "ownedPct": 14.8,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -3339,7 +3339,7 @@
     "rankMin": 129,
     "rankMax": 342,
     "rankStd": 32.99,
-    "ownedPct": 21.5,
+    "ownedPct": 21.2,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -3355,7 +3355,7 @@
     "rankMin": 128,
     "rankMax": 354,
     "rankStd": 34.76,
-    "ownedPct": 17.5,
+    "ownedPct": 17.1,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -3371,7 +3371,7 @@
     "rankMin": 183,
     "rankMax": 282,
     "rankStd": 15.77,
-    "ownedPct": 73.8,
+    "ownedPct": 74,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -3435,7 +3435,7 @@
     "rankMin": 153,
     "rankMax": 305,
     "rankStd": 25.83,
-    "ownedPct": 3.8,
+    "ownedPct": 3.9,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -3451,7 +3451,7 @@
     "rankMin": 176,
     "rankMax": 332,
     "rankStd": 24.5,
-    "ownedPct": 42.4,
+    "ownedPct": 42.3,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -3467,7 +3467,7 @@
     "rankMin": 144,
     "rankMax": 333,
     "rankStd": 28.98,
-    "ownedPct": 40,
+    "ownedPct": 39.9,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -3499,7 +3499,7 @@
     "rankMin": 175,
     "rankMax": 333,
     "rankStd": 21.01,
-    "ownedPct": 59,
+    "ownedPct": 58.6,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -3531,7 +3531,7 @@
     "rankMin": 185,
     "rankMax": 344,
     "rankStd": 21.32,
-    "ownedPct": 57.9,
+    "ownedPct": 57.4,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -3579,7 +3579,7 @@
     "rankMin": 158,
     "rankMax": 309,
     "rankStd": 25.66,
-    "ownedPct": 7.5,
+    "ownedPct": 7.8,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -3611,7 +3611,7 @@
     "rankMin": 174,
     "rankMax": 314,
     "rankStd": 25.08,
-    "ownedPct": 2.4,
+    "ownedPct": 2.5,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -3643,7 +3643,7 @@
     "rankMin": 124,
     "rankMax": 349,
     "rankStd": 36.5,
-    "ownedPct": 4.7,
+    "ownedPct": 4.8,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -3723,7 +3723,7 @@
     "rankMin": 102,
     "rankMax": 327,
     "rankStd": 45.64,
-    "ownedPct": 1.6,
+    "ownedPct": 1.5,
     "byeWeek": null,
     "scoring": "PPR"
   },
@@ -3755,7 +3755,7 @@
     "rankMin": 90,
     "rankMax": 370,
     "rankStd": 51.78,
-    "ownedPct": 11.3,
+    "ownedPct": 11.7,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -3819,7 +3819,7 @@
     "rankMin": 174,
     "rankMax": 356,
     "rankStd": 26.39,
-    "ownedPct": 55.6,
+    "ownedPct": 55.7,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -3851,7 +3851,7 @@
     "rankMin": 149,
     "rankMax": 314,
     "rankStd": 26.9,
-    "ownedPct": 6.4,
+    "ownedPct": 7.7,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -3867,7 +3867,7 @@
     "rankMin": 150,
     "rankMax": 350,
     "rankStd": 35.21,
-    "ownedPct": 1.2,
+    "ownedPct": 1.3,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -3883,7 +3883,7 @@
     "rankMin": 97,
     "rankMax": 381,
     "rankStd": 43.55,
-    "ownedPct": 5.6,
+    "ownedPct": 5.5,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -3947,7 +3947,7 @@
     "rankMin": 162,
     "rankMax": 356,
     "rankStd": 32.3,
-    "ownedPct": 59.5,
+    "ownedPct": 60,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -4011,7 +4011,7 @@
     "rankMin": 129,
     "rankMax": 343,
     "rankStd": 34.55,
-    "ownedPct": 32.2,
+    "ownedPct": 32.6,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -4043,7 +4043,7 @@
     "rankMin": 146,
     "rankMax": 365,
     "rankStd": 38.26,
-    "ownedPct": 23.7,
+    "ownedPct": 23.4,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -4139,7 +4139,7 @@
     "rankMin": 156,
     "rankMax": 342,
     "rankStd": 30.96,
-    "ownedPct": 87,
+    "ownedPct": 86.9,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -4171,7 +4171,7 @@
     "rankMin": 195,
     "rankMax": 332,
     "rankStd": 26.8,
-    "ownedPct": 90.3,
+    "ownedPct": 90.2,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -4251,7 +4251,7 @@
     "rankMin": 145,
     "rankMax": 314,
     "rankStd": 27.96,
-    "ownedPct": 0.3,
+    "ownedPct": 0.7,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -4299,7 +4299,7 @@
     "rankMin": 175,
     "rankMax": 333,
     "rankStd": 29.94,
-    "ownedPct": 17.7,
+    "ownedPct": 17.8,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -4395,7 +4395,7 @@
     "rankMin": 166,
     "rankMax": 394,
     "rankStd": 37.35,
-    "ownedPct": 10.7,
+    "ownedPct": 10.8,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -4411,7 +4411,7 @@
     "rankMin": 153,
     "rankMax": 359,
     "rankStd": 28.12,
-    "ownedPct": 11.2,
+    "ownedPct": 10.8,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -4443,7 +4443,7 @@
     "rankMin": 203,
     "rankMax": 336,
     "rankStd": 22.12,
-    "ownedPct": 4.4,
+    "ownedPct": 4.5,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -4523,7 +4523,7 @@
     "rankMin": 196,
     "rankMax": 359,
     "rankStd": 23.74,
-    "ownedPct": 21.9,
+    "ownedPct": 21.8,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -4571,7 +4571,7 @@
     "rankMin": 205,
     "rankMax": 353,
     "rankStd": 28.78,
-    "ownedPct": 1.1,
+    "ownedPct": 1.2,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -4587,7 +4587,7 @@
     "rankMin": 148,
     "rankMax": 329,
     "rankStd": 24.6,
-    "ownedPct": 27.9,
+    "ownedPct": 26.7,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -4619,7 +4619,7 @@
     "rankMin": 167,
     "rankMax": 356,
     "rankStd": 36.37,
-    "ownedPct": 55.6,
+    "ownedPct": 55.5,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -4699,7 +4699,7 @@
     "rankMin": 168,
     "rankMax": 362,
     "rankStd": 33.84,
-    "ownedPct": 1.3,
+    "ownedPct": 1.2,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -4731,7 +4731,7 @@
     "rankMin": 221,
     "rankMax": 384,
     "rankStd": 26.47,
-    "ownedPct": 13.4,
+    "ownedPct": 13.1,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -4795,7 +4795,7 @@
     "rankMin": 223,
     "rankMax": 357,
     "rankStd": 23.97,
-    "ownedPct": 39.4,
+    "ownedPct": 38.9,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -4827,7 +4827,7 @@
     "rankMin": 158,
     "rankMax": 357,
     "rankStd": 43.82,
-    "ownedPct": 35.2,
+    "ownedPct": 35.5,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -4875,7 +4875,7 @@
     "rankMin": 185,
     "rankMax": 356,
     "rankStd": 38.15,
-    "ownedPct": 9.9,
+    "ownedPct": 10.2,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -4891,7 +4891,7 @@
     "rankMin": 196,
     "rankMax": 352,
     "rankStd": 31.89,
-    "ownedPct": 36.2,
+    "ownedPct": 35.8,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -4907,7 +4907,7 @@
     "rankMin": 145,
     "rankMax": 363,
     "rankStd": 26.78,
-    "ownedPct": 7.9,
+    "ownedPct": 7.6,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -4971,7 +4971,7 @@
     "rankMin": 146,
     "rankMax": 412,
     "rankStd": 46.96,
-    "ownedPct": 1.2,
+    "ownedPct": 1.3,
     "byeWeek": null,
     "scoring": "PPR"
   },
@@ -4987,7 +4987,7 @@
     "rankMin": 251,
     "rankMax": 364,
     "rankStd": 18.2,
-    "ownedPct": 27.9,
+    "ownedPct": 28.3,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -5019,7 +5019,7 @@
     "rankMin": 167,
     "rankMax": 356,
     "rankStd": 49.88,
-    "ownedPct": 64.4,
+    "ownedPct": 65,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -5035,7 +5035,7 @@
     "rankMin": 228,
     "rankMax": 359,
     "rankStd": 30.48,
-    "ownedPct": 1.1,
+    "ownedPct": 1.2,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -5163,7 +5163,7 @@
     "rankMin": 178,
     "rankMax": 383,
     "rankStd": 40.44,
-    "ownedPct": 28,
+    "ownedPct": 28.2,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -5195,7 +5195,7 @@
     "rankMin": 214,
     "rankMax": 393,
     "rankStd": 29.93,
-    "ownedPct": 0.8,
+    "ownedPct": 0.9,
     "byeWeek": 14,
     "scoring": "PPR"
   },
@@ -5355,7 +5355,7 @@
     "rankMin": 195,
     "rankMax": 402,
     "rankStd": 42.9,
-    "ownedPct": 11.9,
+    "ownedPct": 11.5,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -5627,7 +5627,7 @@
     "rankMin": 263,
     "rankMax": 440,
     "rankStd": 25.35,
-    "ownedPct": 1.9,
+    "ownedPct": 2,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -5643,7 +5643,7 @@
     "rankMin": 240,
     "rankMax": 398,
     "rankStd": 27.59,
-    "ownedPct": 24.8,
+    "ownedPct": 24.7,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -5675,7 +5675,7 @@
     "rankMin": 195,
     "rankMax": 476,
     "rankStd": 47.79,
-    "ownedPct": 5,
+    "ownedPct": 5.1,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -5755,7 +5755,7 @@
     "rankMin": 227,
     "rankMax": 397,
     "rankStd": 41.01,
-    "ownedPct": 6.5,
+    "ownedPct": 6.4,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -5835,7 +5835,7 @@
     "rankMin": 269,
     "rankMax": 383,
     "rankStd": 34.09,
-    "ownedPct": 37.3,
+    "ownedPct": 38,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -5851,7 +5851,7 @@
     "rankMin": 186,
     "rankMax": 383,
     "rankStd": 57.18,
-    "ownedPct": 52.5,
+    "ownedPct": 52,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -5883,7 +5883,7 @@
     "rankMin": 242,
     "rankMax": 430,
     "rankStd": 41.72,
-    "ownedPct": 2.4,
+    "ownedPct": 2.5,
     "byeWeek": 14,
     "scoring": "PPR"
   },
@@ -5915,7 +5915,7 @@
     "rankMin": 172,
     "rankMax": 365,
     "rankStd": 57.48,
-    "ownedPct": 17.9,
+    "ownedPct": 18.4,
     "byeWeek": 5,
     "scoring": "PPR"
   },
@@ -5963,7 +5963,7 @@
     "rankMin": 194,
     "rankMax": 383,
     "rankStd": 34.4,
-    "ownedPct": 31.7,
+    "ownedPct": 32.1,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -6011,7 +6011,7 @@
     "rankMin": 180,
     "rankMax": 389,
     "rankStd": 41.83,
-    "ownedPct": 1.8,
+    "ownedPct": 4.1,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -6075,7 +6075,7 @@
     "rankMin": 268,
     "rankMax": 388,
     "rankStd": 28.16,
-    "ownedPct": 5.2,
+    "ownedPct": 5.6,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -6155,7 +6155,7 @@
     "rankMin": 161,
     "rankMax": 376,
     "rankStd": 58.55,
-    "ownedPct": 5,
+    "ownedPct": 5.1,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -6203,7 +6203,7 @@
     "rankMin": 212,
     "rankMax": 325,
     "rankStd": 38.64,
-    "ownedPct": 75.2,
+    "ownedPct": 75.6,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -6267,7 +6267,7 @@
     "rankMin": 167,
     "rankMax": 374,
     "rankStd": 61.13,
-    "ownedPct": 30.5,
+    "ownedPct": 29.8,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -6507,7 +6507,7 @@
     "rankMin": 288,
     "rankMax": 394,
     "rankStd": 29.3,
-    "ownedPct": 5.8,
+    "ownedPct": 6,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -6763,7 +6763,7 @@
     "rankMin": 190,
     "rankMax": 400,
     "rankStd": 80.98,
-    "ownedPct": 18,
+    "ownedPct": 17.8,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -6795,7 +6795,7 @@
     "rankMin": 203,
     "rankMax": 401,
     "rankStd": 70.05,
-    "ownedPct": 2.4,
+    "ownedPct": 2.5,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -6971,7 +6971,7 @@
     "rankMin": 299,
     "rankMax": 474,
     "rankStd": 46.16,
-    "ownedPct": 0.8,
+    "ownedPct": 0.9,
     "byeWeek": 6,
     "scoring": "PPR"
   },
@@ -7067,7 +7067,7 @@
     "rankMin": 203,
     "rankMax": 398,
     "rankStd": 78.92,
-    "ownedPct": 6.4,
+    "ownedPct": 6.5,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -7083,7 +7083,7 @@
     "rankMin": 320,
     "rankMax": 422,
     "rankStd": 29.92,
-    "ownedPct": 0.2,
+    "ownedPct": 0.6,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -7147,7 +7147,7 @@
     "rankMin": 220,
     "rankMax": 438,
     "rankStd": 70.3,
-    "ownedPct": 21.4,
+    "ownedPct": 21.8,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -7387,7 +7387,7 @@
     "rankMin": 200,
     "rankMax": 484,
     "rankStd": 93.87,
-    "ownedPct": 17.5,
+    "ownedPct": 17.6,
     "byeWeek": 13,
     "scoring": "PPR"
   },
@@ -7627,7 +7627,7 @@
     "rankMin": 263,
     "rankMax": 362,
     "rankStd": 36.54,
-    "ownedPct": 29.9,
+    "ownedPct": 29.4,
     "byeWeek": 7,
     "scoring": "PPR"
   },
@@ -8043,7 +8043,7 @@
     "rankMin": 299,
     "rankMax": 453,
     "rankStd": 57.36,
-    "ownedPct": 4.7,
+    "ownedPct": 5.3,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -8523,7 +8523,7 @@
     "rankMin": 291,
     "rankMax": 388,
     "rankStd": 48.5,
-    "ownedPct": 3.7,
+    "ownedPct": 3.6,
     "byeWeek": 9,
     "scoring": "PPR"
   },
@@ -8539,7 +8539,7 @@
     "rankMin": 373,
     "rankMax": 462,
     "rankStd": 36.39,
-    "ownedPct": 4.1,
+    "ownedPct": 3.6,
     "byeWeek": 10,
     "scoring": "PPR"
   },
@@ -8555,7 +8555,7 @@
     "rankMin": 295,
     "rankMax": 386,
     "rankStd": 45.5,
-    "ownedPct": 5.8,
+    "ownedPct": 5.7,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -8635,7 +8635,7 @@
     "rankMin": 315,
     "rankMax": 374,
     "rankStd": 29.5,
-    "ownedPct": 1.2,
+    "ownedPct": 1.3,
     "byeWeek": 11,
     "scoring": "PPR"
   },
@@ -8715,7 +8715,7 @@
     "rankMin": 340,
     "rankMax": 371,
     "rankStd": 15.5,
-    "ownedPct": 20,
+    "ownedPct": 19.9,
     "byeWeek": 8,
     "scoring": "PPR"
   },
@@ -8955,7 +8955,7 @@
     "rankMin": 329,
     "rankMax": 456,
     "rankStd": 63.5,
-    "ownedPct": 1.9,
+    "ownedPct": 2,
     "byeWeek": null,
     "scoring": "PPR"
   },
