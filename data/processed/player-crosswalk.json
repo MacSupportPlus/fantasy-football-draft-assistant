@@ -5536,6 +5536,14 @@
     "gsisId": "00-0040049"
   },
   {
+    "sleeperId": "12851",
+    "name": "Rivaldo Fairweather",
+    "position": "TE",
+    "team": "CHI",
+    "fantasyProsId": null,
+    "gsisId": null
+  },
+  {
     "sleeperId": "12863",
     "name": "Andrew Armstrong",
     "position": "WR",
@@ -6797,6 +6805,14 @@
     "position": "QB",
     "team": "ATL",
     "fantasyProsId": 28428,
+    "gsisId": null
+  },
+  {
+    "sleeperId": "13603",
+    "name": "Gregory Desrosiers Jr.",
+    "position": "RB",
+    "team": "LAC",
+    "fantasyProsId": 28510,
     "gsisId": null
   },
   {

@@ -15,15 +15,15 @@
   },
   {
     "source": "fantasypros",
-    "name": "Najee Harris",
-    "position": "RB",
+    "name": "Aaron Rodgers",
+    "position": "QB",
     "team": "FA",
     "reason": "no-name-match"
   },
   {
     "source": "fantasypros",
-    "name": "Aaron Rodgers",
-    "position": "QB",
+    "name": "Najee Harris",
+    "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -359,13 +359,6 @@
   {
     "source": "fantasypros",
     "name": "Avery Williams",
-    "position": "RB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Gregory Desrosiers Jr.",
     "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
