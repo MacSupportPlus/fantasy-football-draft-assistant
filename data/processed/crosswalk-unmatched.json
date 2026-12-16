@@ -15,15 +15,15 @@
   },
   {
     "source": "fantasypros",
-    "name": "Aaron Rodgers",
-    "position": "QB",
+    "name": "Najee Harris",
+    "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
   },
   {
     "source": "fantasypros",
-    "name": "Najee Harris",
-    "position": "RB",
+    "name": "Aaron Rodgers",
+    "position": "QB",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -100,13 +100,6 @@
   {
     "source": "fantasypros",
     "name": "Nick Folk",
-    "position": "K",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Ben Sauls",
     "position": "K",
     "team": "FA",
     "reason": "no-name-match"
@@ -191,13 +184,6 @@
   {
     "source": "fantasypros",
     "name": "Gabe Davis",
-    "position": "WR",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Theo Wease Jr.",
     "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
@@ -498,13 +484,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Jason Brownlee",
-    "position": "WR",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Ja'Quinden Jackson",
     "position": "RB",
     "team": "FA",
@@ -799,13 +778,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Cedrick Wilson Jr.",
-    "position": "WR",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Chris Myarick",
     "position": "TE",
     "team": "FA",
@@ -836,13 +808,6 @@
     "source": "fantasypros",
     "name": "Collin Hill",
     "position": "QB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Messiah Swinson",
-    "position": "TE",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -898,13 +863,6 @@
   {
     "source": "fantasypros",
     "name": "DJ Rogers",
-    "position": "TE",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Zach Horton",
     "position": "TE",
     "team": "FA",
     "reason": "no-name-match"
@@ -2458,13 +2416,6 @@
   },
   {
     "source": "nflverse",
-    "name": "Cedrick Wilson",
-    "position": "WR",
-    "team": "NO",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
     "name": "Justin Jackson",
     "position": "RB",
     "team": "DET",
@@ -3361,6 +3312,13 @@
   },
   {
     "source": "nflverse",
+    "name": "Ihmir Smith-Marsette",
+    "position": "WR",
+    "team": "NYG",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
     "name": "Larry Rountree",
     "position": "RB",
     "team": "LAC",
@@ -4078,13 +4036,6 @@
     "name": "Ty Zentner",
     "position": "P",
     "team": "TEN",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Jason Brownlee",
-    "position": "WR",
-    "team": "NYJ",
     "reason": "no-name-match"
   },
   {

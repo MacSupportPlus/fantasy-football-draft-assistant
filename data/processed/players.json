@@ -1386,6 +1386,17 @@
     "searchRank": 663
   },
   {
+    "id": "5113",
+    "name": "Cedrick Wilson Jr.",
+    "position": "WR",
+    "team": "DET",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 8,
+    "age": 31,
+    "searchRank": 353
+  },
+  {
     "id": "5119",
     "name": "Jason Sanders",
     "position": "K",
@@ -2006,8 +2017,8 @@
     "name": "Stephen Carlson",
     "position": "TE",
     "team": "CHI",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 7,
     "age": 30,
     "searchRank": 552
@@ -2748,17 +2759,6 @@
     "yearsExp": 5,
     "age": 26,
     "searchRank": 67
-  },
-  {
-    "id": "7559",
-    "name": "Ihmir Smith-Marsette",
-    "position": "WR",
-    "team": "BAL",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 5,
-    "age": 27,
-    "searchRank": 499
   },
   {
     "id": "7562",
@@ -4108,7 +4108,7 @@
     "position": "WR",
     "team": "SEA",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 28,
     "searchRank": 150
@@ -5223,6 +5223,17 @@
     "yearsExp": 3,
     "age": 25,
     "searchRank": 531
+  },
+  {
+    "id": "11311",
+    "name": "Jason Brownlee",
+    "position": "WR",
+    "team": "LV",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 3,
+    "age": 27,
+    "searchRank": 336
   },
   {
     "id": "11320",
@@ -6354,7 +6365,7 @@
     "status": "Inactive",
     "injuryStatus": "IR",
     "yearsExp": 2,
-    "age": 26,
+    "age": 27,
     "searchRank": 454
   },
   {
@@ -6389,6 +6400,17 @@
     "yearsExp": 2,
     "age": 27,
     "searchRank": 604
+  },
+  {
+    "id": "12154",
+    "name": "Messiah Swinson",
+    "position": "TE",
+    "team": "CAR",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 2,
+    "age": 26,
+    "searchRank": 335
   },
   {
     "id": "12171",
@@ -7352,8 +7374,8 @@
     "name": "Gavin Bartholomew",
     "position": "TE",
     "team": "MIN",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 1,
     "age": 23,
     "searchRank": 667
@@ -7485,7 +7507,7 @@
     "position": "TE",
     "team": "BUF",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 24,
     "searchRank": 627
@@ -7623,6 +7645,17 @@
     "searchRank": 549
   },
   {
+    "id": "12860",
+    "name": "Theo Wease Jr.",
+    "position": "WR",
+    "team": "LAC",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 1,
+    "age": 25,
+    "searchRank": 666
+  },
+  {
     "id": "12863",
     "name": "Andrew Armstrong",
     "position": "WR",
@@ -7685,7 +7718,7 @@
     "status": "Active",
     "injuryStatus": "Out",
     "yearsExp": 1,
-    "age": 23,
+    "age": 24,
     "searchRank": 503
   },
   {
@@ -7920,6 +7953,17 @@
     "searchRank": 665
   },
   {
+    "id": "13066",
+    "name": "Ben Sauls",
+    "position": "K",
+    "team": "NYG",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 1,
+    "age": 25,
+    "searchRank": 326
+  },
+  {
     "id": "13074",
     "name": "Isaiah Neyor",
     "position": "WR",
@@ -7938,7 +7982,7 @@
     "status": "Active",
     "injuryStatus": "Out",
     "yearsExp": 1,
-    "age": 24,
+    "age": 25,
     "searchRank": 655
   },
   {
@@ -7962,6 +8006,17 @@
     "yearsExp": 1,
     "age": 24,
     "searchRank": 648
+  },
+  {
+    "id": "13110",
+    "name": "Zach Horton",
+    "position": "TE",
+    "team": "LAR",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 1,
+    "age": 24,
+    "searchRank": 668
   },
   {
     "id": "13116",
@@ -8002,7 +8057,7 @@
     "position": "WR",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 25,
     "searchRank": 658
@@ -8026,7 +8081,7 @@
     "status": "Inactive",
     "injuryStatus": "IR",
     "yearsExp": 1,
-    "age": 24,
+    "age": 25,
     "searchRank": 563
   },
   {
@@ -8574,7 +8629,7 @@
     "position": "TE",
     "team": "LAR",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 24,
     "searchRank": 655
@@ -9027,7 +9082,7 @@
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 0,
-    "age": 23,
+    "age": 24,
     "searchRank": 527
   },
   {

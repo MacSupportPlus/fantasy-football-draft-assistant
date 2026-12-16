@@ -1008,6 +1008,14 @@
     "gsisId": "00-0034161"
   },
   {
+    "sleeperId": "5113",
+    "name": "Cedrick Wilson Jr.",
+    "position": "WR",
+    "team": "DET",
+    "fantasyProsId": 17262,
+    "gsisId": "00-0034418"
+  },
+  {
     "sleeperId": "5119",
     "name": "Jason Sanders",
     "position": "K",
@@ -1998,14 +2006,6 @@
     "team": "ATL",
     "fantasyProsId": 20164,
     "gsisId": "00-0036970"
-  },
-  {
-    "sleeperId": "7559",
-    "name": "Ihmir Smith-Marsette",
-    "position": "WR",
-    "team": "BAL",
-    "fantasyProsId": 20116,
-    "gsisId": "00-0036635"
   },
   {
     "sleeperId": "7562",
@@ -3800,6 +3800,14 @@
     "gsisId": "00-0038496"
   },
   {
+    "sleeperId": "11311",
+    "name": "Jason Brownlee",
+    "position": "WR",
+    "team": "LV",
+    "fantasyProsId": 25754,
+    "gsisId": "00-0038492"
+  },
+  {
     "sleeperId": "11320",
     "name": "Nikko Remigio",
     "position": "WR",
@@ -4645,6 +4653,14 @@
     "position": "TE",
     "team": "GB",
     "fantasyProsId": null,
+    "gsisId": null
+  },
+  {
+    "sleeperId": "12154",
+    "name": "Messiah Swinson",
+    "position": "TE",
+    "team": "CAR",
+    "fantasyProsId": 26439,
     "gsisId": null
   },
   {
@@ -5544,6 +5560,14 @@
     "gsisId": null
   },
   {
+    "sleeperId": "12860",
+    "name": "Theo Wease Jr.",
+    "position": "WR",
+    "team": "LAC",
+    "fantasyProsId": 27222,
+    "gsisId": "00-0040311"
+  },
+  {
     "sleeperId": "12863",
     "name": "Andrew Armstrong",
     "position": "WR",
@@ -5760,6 +5784,14 @@
     "gsisId": "00-0040067"
   },
   {
+    "sleeperId": "13066",
+    "name": "Ben Sauls",
+    "position": "K",
+    "team": "NYG",
+    "fantasyProsId": 27798,
+    "gsisId": null
+  },
+  {
     "sleeperId": "13074",
     "name": "Isaiah Neyor",
     "position": "WR",
@@ -5790,6 +5822,14 @@
     "team": "BAL",
     "fantasyProsId": 27829,
     "gsisId": "00-0040259"
+  },
+  {
+    "sleeperId": "13110",
+    "name": "Zach Horton",
+    "position": "TE",
+    "team": "LAR",
+    "fantasyProsId": 27833,
+    "gsisId": null
   },
   {
     "sleeperId": "13116",
