@@ -784,14 +784,6 @@
     "gsisId": null
   },
   {
-    "sleeperId": "4718",
-    "name": "Dare Ogunbowale",
-    "position": "RB",
-    "team": "HOU",
-    "fantasyProsId": 16879,
-    "gsisId": "00-0033854"
-  },
-  {
     "sleeperId": "4744",
     "name": "Barrett Burns",
     "position": "TE",
@@ -1968,14 +1960,6 @@
     "gsisId": "00-0036590"
   },
   {
-    "sleeperId": "7537",
-    "name": "Jaret Patterson",
-    "position": "RB",
-    "team": "DEN",
-    "fantasyProsId": 20155,
-    "gsisId": "00-0036755"
-  },
-  {
     "sleeperId": "7538",
     "name": "Zach Wilson",
     "position": "QB",
@@ -2390,14 +2374,6 @@
     "team": "PHI",
     "fantasyProsId": 23755,
     "gsisId": "00-0038092"
-  },
-  {
-    "sleeperId": "8116",
-    "name": "Pierre Strong Jr.",
-    "position": "RB",
-    "team": "GB",
-    "fantasyProsId": 24173,
-    "gsisId": "00-0038098"
   },
   {
     "sleeperId": "8117",
@@ -3632,14 +3608,6 @@
     "gsisId": "00-0038640"
   },
   {
-    "sleeperId": "11056",
-    "name": "Jared Wayne",
-    "position": "WR",
-    "team": "MIA",
-    "fantasyProsId": 25495,
-    "gsisId": "00-0038728"
-  },
-  {
     "sleeperId": "11058",
     "name": "Blake Grupe",
     "position": "K",
@@ -3718,6 +3686,14 @@
     "team": "CLE",
     "fantasyProsId": 25657,
     "gsisId": "00-0038710"
+  },
+  {
+    "sleeperId": "11210",
+    "name": "Malik Heath",
+    "position": "WR",
+    "team": "WAS",
+    "fantasyProsId": 25668,
+    "gsisId": "00-0038465"
   },
   {
     "sleeperId": "11237",
@@ -4690,7 +4666,7 @@
   {
     "sleeperId": "12267",
     "name": "Qadir Ismail",
-    "position": "WR",
+    "position": "TE",
     "team": "CHI",
     "fantasyProsId": null,
     "gsisId": null
@@ -4742,6 +4718,14 @@
     "team": "KC",
     "fantasyProsId": 27259,
     "gsisId": "00-0040078"
+  },
+  {
+    "sleeperId": "12457",
+    "name": "Jaydon Blue",
+    "position": "RB",
+    "team": "NO",
+    "fantasyProsId": 24344,
+    "gsisId": "00-0040586"
   },
   {
     "sleeperId": "12460",
@@ -6208,6 +6192,14 @@
     "gsisId": "00-0041525"
   },
   {
+    "sleeperId": "13312",
+    "name": "Josh Kattus",
+    "position": "TE",
+    "team": "MIN",
+    "fantasyProsId": null,
+    "gsisId": null
+  },
+  {
     "sleeperId": "13313",
     "name": "Emmanuel Henderson Jr.",
     "position": "WR",
@@ -6446,6 +6438,14 @@
     "team": "JAX",
     "fantasyProsId": 28139,
     "gsisId": "00-0041216"
+  },
+  {
+    "sleeperId": "13357",
+    "name": "Lance Mason",
+    "position": "TE",
+    "team": "NE",
+    "fantasyProsId": null,
+    "gsisId": null
   },
   {
     "sleeperId": "13380",
@@ -6849,7 +6849,7 @@
   },
   {
     "sleeperId": "13603",
-    "name": "Gregory Desrosiers Jr.",
+    "name": "Gregory Desrosiers",
     "position": "RB",
     "team": "LAC",
     "fantasyProsId": 28510,
@@ -7080,6 +7080,14 @@
     "gsisId": null
   },
   {
+    "sleeperId": "13923",
+    "name": "Joshua Pitsenberger",
+    "position": "RB",
+    "team": "HOU",
+    "fantasyProsId": null,
+    "gsisId": null
+  },
+  {
     "sleeperId": "13949",
     "name": "Damon Bankston",
     "position": "RB",
@@ -7142,14 +7150,6 @@
     "team": "MIA",
     "fantasyProsId": null,
     "gsisId": "00-0041436"
-  },
-  {
-    "sleeperId": "14058",
-    "name": "Malick Meiga",
-    "position": "WR",
-    "team": "MIA",
-    "fantasyProsId": null,
-    "gsisId": null
   },
   {
     "sleeperId": "HOU",
