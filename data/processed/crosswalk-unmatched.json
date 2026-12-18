@@ -141,13 +141,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Pierre Strong Jr.",
-    "position": "RB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Taysom Hill",
     "position": "TE",
     "team": "FA",
@@ -3686,13 +3679,6 @@
     "name": "Isaiah Spiller",
     "position": "RB",
     "team": "LAC",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Pierre Strong",
-    "position": "RB",
-    "team": "CLE",
     "reason": "no-name-match"
   },
   {
