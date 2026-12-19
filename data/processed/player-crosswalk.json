@@ -1064,6 +1064,14 @@
     "gsisId": null
   },
   {
+    "sleeperId": "5230",
+    "name": "Michael Badgley",
+    "position": "K",
+    "team": "PIT",
+    "fantasyProsId": 17693,
+    "gsisId": "00-0034084"
+  },
+  {
     "sleeperId": "5282",
     "name": "Duplicate Player",
     "position": "WR",
@@ -3648,6 +3656,14 @@
     "gsisId": null
   },
   {
+    "sleeperId": "11145",
+    "name": "Tanner Brown",
+    "position": "K",
+    "team": "NO",
+    "fantasyProsId": 25616,
+    "gsisId": "00-0038354"
+  },
+  {
     "sleeperId": "11157",
     "name": "Brycen Tremayne",
     "position": "WR",
@@ -3854,14 +3870,6 @@
     "team": "SEA",
     "fantasyProsId": 25885,
     "gsisId": "00-0038797"
-  },
-  {
-    "sleeperId": "11439",
-    "name": "Jaleel McLaughlin",
-    "position": "RB",
-    "team": "LAC",
-    "fantasyProsId": 25876,
-    "gsisId": "00-0038794"
   },
   {
     "sleeperId": "11474",
