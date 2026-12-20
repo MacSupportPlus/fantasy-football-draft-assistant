@@ -203,7 +203,7 @@
     "position": "QB",
     "team": "CHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 14,
     "age": 38,
     "searchRank": 555
@@ -390,7 +390,7 @@
     "position": "WR",
     "team": "DET",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 11,
     "age": 33,
     "searchRank": 287
@@ -1028,7 +1028,7 @@
     "position": "QB",
     "team": "SEA",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 9,
     "age": 31,
     "searchRank": 570
@@ -1094,7 +1094,7 @@
     "position": "RB",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 8,
     "age": 29,
     "searchRank": 10
@@ -1239,7 +1239,7 @@
     "status": "Active",
     "injuryStatus": null,
     "yearsExp": 8,
-    "age": 31,
+    "age": 32,
     "searchRank": 180
   },
   {
@@ -2370,7 +2370,7 @@
     "position": "RB",
     "team": "CHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 6,
     "age": 27,
     "searchRank": 528
@@ -2590,7 +2590,7 @@
     "position": "RB",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 6,
     "age": 29,
     "searchRank": 625
@@ -2645,7 +2645,7 @@
     "position": "WR",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5,
     "age": 28,
     "searchRank": 33
@@ -2677,8 +2677,8 @@
     "name": "Feleipe Franks",
     "position": "TE",
     "team": "CAR",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 5,
     "age": 28,
     "searchRank": 678
@@ -2842,8 +2842,8 @@
     "name": "Dyami Brown",
     "position": "WR",
     "team": "WAS",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 5,
     "age": 27,
     "searchRank": 616
@@ -2986,7 +2986,7 @@
     "position": "RB",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5,
     "age": 28,
     "searchRank": 58
@@ -3144,17 +3144,6 @@
     "yearsExp": 5,
     "age": 28,
     "searchRank": 691
-  },
-  {
-    "id": "7922",
-    "name": "Riley Patterson",
-    "position": "K",
-    "team": "BAL",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 5,
-    "age": 27,
-    "searchRank": 241
   },
   {
     "id": "7933",
@@ -3590,8 +3579,8 @@
     "name": "Brian Robinson Jr.",
     "position": "RB",
     "team": "ATL",
-    "status": "Inactive",
-    "injuryStatus": "IR",
+    "status": "Active",
+    "injuryStatus": null,
     "yearsExp": 4,
     "age": 27,
     "searchRank": 80
@@ -3623,8 +3612,8 @@
     "name": "Malik Willis",
     "position": "QB",
     "team": "MIA",
-    "status": "Inactive",
-    "injuryStatus": "IR",
+    "status": "Active",
+    "injuryStatus": "Questionable",
     "yearsExp": 4,
     "age": 27,
     "searchRank": 122
@@ -4537,7 +4526,7 @@
     "position": "RB",
     "team": "SEA",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 3,
     "age": 25,
     "searchRank": 101
@@ -4712,8 +4701,8 @@
     "name": "Will Mallory",
     "position": "TE",
     "team": "IND",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 3,
     "age": 27,
     "searchRank": 681
@@ -5324,6 +5313,17 @@
     "searchRank": 161
   },
   {
+    "id": "11439",
+    "name": "Jaleel McLaughlin",
+    "position": "RB",
+    "team": "LAC",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 3,
+    "age": 26,
+    "searchRank": 698
+  },
+  {
     "id": "11474",
     "name": "Dylan Drummond",
     "position": "WR",
@@ -5340,7 +5340,7 @@
     "position": "WR",
     "team": "NO",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3,
     "age": 25,
     "searchRank": 700
@@ -5395,7 +5395,7 @@
     "position": "QB",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2,
     "age": 26,
     "searchRank": 503
@@ -5560,7 +5560,7 @@
     "position": "RB",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2,
     "age": 24,
     "searchRank": 686
@@ -5889,8 +5889,8 @@
     "name": "Devontez Walker",
     "position": "WR",
     "team": "BAL",
-    "status": "Active",
-    "injuryStatus": "Out",
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 2,
     "age": 25,
     "searchRank": 650
@@ -7385,8 +7385,8 @@
     "name": "Tyler Loop",
     "position": "K",
     "team": "BAL",
-    "status": "Inactive",
-    "injuryStatus": "IR",
+    "status": "Active",
+    "injuryStatus": "Questionable",
     "yearsExp": 1,
     "age": 25,
     "searchRank": 150
@@ -7698,17 +7698,6 @@
     "yearsExp": 1,
     "age": 25,
     "searchRank": 596
-  },
-  {
-    "id": "12889",
-    "name": "Beaux Collins",
-    "position": "WR",
-    "team": "ATL",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 1,
-    "age": 24,
-    "searchRank": 503
   },
   {
     "id": "12897",
@@ -8706,7 +8695,7 @@
     "position": "QB",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 24,
     "searchRank": 647
@@ -8937,7 +8926,7 @@
     "position": "WR",
     "team": "BUF",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 24,
     "searchRank": 392
@@ -9091,7 +9080,7 @@
     "position": "RB",
     "team": "KC",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 24,
     "searchRank": 527
@@ -9541,8 +9530,8 @@
     "name": "Hayden Large",
     "position": "TE",
     "team": "CHI",
-    "status": "Inactive",
-    "injuryStatus": "IR",
+    "status": "Active",
+    "injuryStatus": null,
     "yearsExp": 0,
     "age": 24,
     "searchRank": 633

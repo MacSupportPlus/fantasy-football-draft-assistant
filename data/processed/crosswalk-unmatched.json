@@ -57,13 +57,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Jaleel McLaughlin",
-    "position": "RB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Jarquez Hunter",
     "position": "RB",
     "team": "FA",
@@ -267,6 +260,13 @@
   },
   {
     "source": "fantasypros",
+    "name": "Riley Patterson",
+    "position": "K",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
     "name": "Riley Nowakowski",
     "position": "TE",
     "team": "PIT",
@@ -388,6 +388,13 @@
     "source": "fantasypros",
     "name": "Jonathan Williams",
     "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Beaux Collins",
+    "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -4127,13 +4134,6 @@
     "name": "Hunter Luepke",
     "position": "FB",
     "team": "DAL",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
-    "name": "Jaleel McLaughlin",
-    "position": "RB",
-    "team": "DEN",
     "reason": "no-name-match"
   },
   {

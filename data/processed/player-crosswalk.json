@@ -2288,14 +2288,6 @@
     "gsisId": "00-0036754"
   },
   {
-    "sleeperId": "7922",
-    "name": "Riley Patterson",
-    "position": "K",
-    "team": "BAL",
-    "fantasyProsId": 23370,
-    "gsisId": "00-0036816"
-  },
-  {
     "sleeperId": "7933",
     "name": "Alex Kessman",
     "position": "K",
@@ -3870,6 +3862,14 @@
     "team": "SEA",
     "fantasyProsId": 25885,
     "gsisId": "00-0038797"
+  },
+  {
+    "sleeperId": "11439",
+    "name": "Jaleel McLaughlin",
+    "position": "RB",
+    "team": "LAC",
+    "fantasyProsId": 25876,
+    "gsisId": "00-0038794"
   },
   {
     "sleeperId": "11474",
@@ -5598,14 +5598,6 @@
     "team": "NYG",
     "fantasyProsId": 27663,
     "gsisId": "00-0040431"
-  },
-  {
-    "sleeperId": "12889",
-    "name": "Beaux Collins",
-    "position": "WR",
-    "team": "ATL",
-    "fantasyProsId": 22925,
-    "gsisId": "00-0040432"
   },
   {
     "sleeperId": "12897",
