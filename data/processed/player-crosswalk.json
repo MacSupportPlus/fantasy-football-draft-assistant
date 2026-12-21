@@ -2377,7 +2377,7 @@
   },
   {
     "sleeperId": "8116",
-    "name": "Pierre Strong Jr.",
+    "name": "Pierre Strong",
     "position": "RB",
     "team": "PIT",
     "fantasyProsId": 24173,
@@ -5798,14 +5798,6 @@
     "team": "CHI",
     "fantasyProsId": 27810,
     "gsisId": "00-0040277"
-  },
-  {
-    "sleeperId": "13101",
-    "name": "Gage Larvadain",
-    "position": "WR",
-    "team": "BAL",
-    "fantasyProsId": 27829,
-    "gsisId": "00-0040259"
   },
   {
     "sleeperId": "13110",
