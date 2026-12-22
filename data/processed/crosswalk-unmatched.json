@@ -50,13 +50,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Darius Slayton",
-    "position": "WR",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Jarquez Hunter",
     "position": "RB",
     "team": "FA",
@@ -246,13 +239,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Riley Patterson",
-    "position": "K",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Riley Nowakowski",
     "position": "TE",
     "team": "PIT",
@@ -305,6 +291,13 @@
     "name": "JuJu Smith-Schuster",
     "position": "WR",
     "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Eric Gray",
+    "position": "RB",
+    "team": "IND",
     "reason": "no-name-match"
   },
   {
@@ -1276,13 +1269,6 @@
   {
     "source": "fantasypros",
     "name": "Chris Hilton Jr.",
-    "position": "WR",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Cameron Dorner",
     "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
@@ -2836,13 +2822,6 @@
   },
   {
     "source": "nflverse",
-    "name": "Darius Slayton",
-    "position": "WR",
-    "team": "NYG",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
     "name": "Joseph Fortson",
     "position": "TE",
     "team": "KC",
@@ -4040,6 +4019,13 @@
   },
   {
     "source": "nflverse",
+    "name": "John FitzPatrick",
+    "position": "TE",
+    "team": "GB",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
     "name": "Kwamie Lassiter",
     "position": "WR",
     "team": "CIN",
@@ -4071,6 +4057,13 @@
     "name": "Tucker Fisk",
     "position": "TE",
     "team": "LAC",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
+    "name": "Eric Gray",
+    "position": "RB",
+    "team": "NYG",
     "reason": "no-name-match"
   },
   {

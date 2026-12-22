@@ -929,7 +929,7 @@
     "position": "K",
     "team": "KC",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 9,
     "age": 31,
     "searchRank": 155
@@ -1226,7 +1226,7 @@
     "position": "QB",
     "team": "PIT",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 8,
     "age": 31,
     "searchRank": 655
@@ -1914,6 +1914,17 @@
     "searchRank": 478
   },
   {
+    "id": "6149",
+    "name": "Darius Slayton",
+    "position": "WR",
+    "team": "MIN",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 7,
+    "age": 29,
+    "searchRank": 541
+  },
+  {
     "id": "6154",
     "name": "David Sills V",
     "position": "WR",
@@ -2590,7 +2601,7 @@
     "position": "RB",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6,
     "age": 29,
     "searchRank": 625
@@ -2680,7 +2691,7 @@
     "status": "Inactive",
     "injuryStatus": "IR",
     "yearsExp": 5,
-    "age": 28,
+    "age": 29,
     "searchRank": 678
   },
   {
@@ -2810,7 +2821,7 @@
     "position": "WR",
     "team": "BAL",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "NA",
     "yearsExp": 5,
     "age": 27,
     "searchRank": 203
@@ -3146,6 +3157,17 @@
     "searchRank": 691
   },
   {
+    "id": "7922",
+    "name": "Riley Patterson",
+    "position": "K",
+    "team": "WAS",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 5,
+    "age": 27,
+    "searchRank": 241
+  },
+  {
     "id": "7933",
     "name": "Alex Kessman",
     "position": "K",
@@ -3426,7 +3448,7 @@
     "position": "WR",
     "team": "WAS",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Doubtful",
     "yearsExp": 4,
     "age": 26,
     "searchRank": 679
@@ -4037,17 +4059,6 @@
     "searchRank": 646
   },
   {
-    "id": "8500",
-    "name": "John FitzPatrick",
-    "position": "TE",
-    "team": "KC",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 4,
-    "age": 26,
-    "searchRank": 392
-  },
-  {
     "id": "8523",
     "name": "Nick Muse",
     "position": "TE",
@@ -4438,7 +4449,7 @@
     "position": "WR",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3,
     "age": 26,
     "searchRank": 484
@@ -4449,7 +4460,7 @@
     "position": "WR",
     "team": "HOU",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 27,
     "searchRank": 187
@@ -4680,7 +4691,7 @@
     "position": "WR",
     "team": "HOU",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3,
     "age": 26,
     "searchRank": 679
@@ -4728,17 +4739,6 @@
     "yearsExp": 3,
     "age": 26,
     "searchRank": 99
-  },
-  {
-    "id": "10223",
-    "name": "Eric Gray",
-    "position": "RB",
-    "team": "IND",
-    "status": "Active",
-    "injuryStatus": null,
-    "yearsExp": 3,
-    "age": 27,
-    "searchRank": 568
   },
   {
     "id": "10224",
@@ -5164,7 +5164,7 @@
     "position": "QB",
     "team": "NE",
     "status": "Active",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3,
     "age": 28,
     "searchRank": 656
@@ -6255,7 +6255,7 @@
     "status": "Active",
     "injuryStatus": "Out",
     "yearsExp": 2,
-    "age": 26,
+    "age": 27,
     "searchRank": 496
   },
   {
@@ -8805,7 +8805,7 @@
     "position": "TE",
     "team": "PHI",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 0,
     "age": 23,
     "searchRank": 140
@@ -8937,7 +8937,7 @@
     "position": "QB",
     "team": "KC",
     "status": "Active",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0,
     "age": 24,
     "searchRank": 515
@@ -9757,6 +9757,17 @@
     "searchRank": 9999999
   },
   {
+    "id": "13962",
+    "name": "Cameron Dorner",
+    "position": "WR",
+    "team": "TEN",
+    "status": "Active",
+    "injuryStatus": null,
+    "yearsExp": 0,
+    "age": 22,
+    "searchRank": 629
+  },
+  {
     "id": "13963",
     "name": "Nick DeGennaro",
     "position": "WR",
@@ -9783,8 +9794,8 @@
     "name": "Drew Stevens",
     "position": "K",
     "team": "WAS",
-    "status": "Active",
-    "injuryStatus": null,
+    "status": "Inactive",
+    "injuryStatus": "IR",
     "yearsExp": 0,
     "age": 23,
     "searchRank": 630

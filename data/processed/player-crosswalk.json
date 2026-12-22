@@ -1392,6 +1392,14 @@
     "gsisId": "00-0035283"
   },
   {
+    "sleeperId": "6149",
+    "name": "Darius Slayton",
+    "position": "WR",
+    "team": "MIN",
+    "fantasyProsId": 18706,
+    "gsisId": "00-0035535"
+  },
+  {
     "sleeperId": "6154",
     "name": "David Sills V",
     "position": "WR",
@@ -2288,6 +2296,14 @@
     "gsisId": "00-0036754"
   },
   {
+    "sleeperId": "7922",
+    "name": "Riley Patterson",
+    "position": "K",
+    "team": "WAS",
+    "fantasyProsId": 23370,
+    "gsisId": "00-0036816"
+  },
+  {
     "sleeperId": "7933",
     "name": "Alex Kessman",
     "position": "K",
@@ -2936,14 +2952,6 @@
     "gsisId": "00-0037292"
   },
   {
-    "sleeperId": "8500",
-    "name": "John FitzPatrick",
-    "position": "TE",
-    "team": "KC",
-    "fantasyProsId": 24181,
-    "gsisId": "00-0037306"
-  },
-  {
     "sleeperId": "8523",
     "name": "Nick Muse",
     "position": "TE",
@@ -3438,14 +3446,6 @@
     "team": "GB",
     "fantasyProsId": 23020,
     "gsisId": "00-0039146"
-  },
-  {
-    "sleeperId": "10223",
-    "name": "Eric Gray",
-    "position": "RB",
-    "team": "IND",
-    "fantasyProsId": 23075,
-    "gsisId": "00-0038396"
   },
   {
     "sleeperId": "10224",
@@ -7093,6 +7093,14 @@
     "position": "TE",
     "team": "GB",
     "fantasyProsId": null,
+    "gsisId": null
+  },
+  {
+    "sleeperId": "13962",
+    "name": "Cameron Dorner",
+    "position": "WR",
+    "team": "TEN",
+    "fantasyProsId": 28817,
     "gsisId": null
   },
   {
