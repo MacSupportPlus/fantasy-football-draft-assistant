@@ -297,7 +297,7 @@
     "source": "fantasypros",
     "name": "Eric Gray",
     "position": "RB",
-    "team": "IND",
+    "team": "FA",
     "reason": "no-name-match"
   },
   {
@@ -325,13 +325,6 @@
     "source": "fantasypros",
     "name": "Jermar Jefferson",
     "position": "RB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Gage Larvadain",
-    "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -934,13 +927,6 @@
     "source": "fantasypros",
     "name": "Shedrick Jackson",
     "position": "WR",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "RJ Maryland",
-    "position": "TE",
     "team": "FA",
     "reason": "no-name-match"
   },

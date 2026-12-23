@@ -5800,6 +5800,14 @@
     "gsisId": "00-0040277"
   },
   {
+    "sleeperId": "13101",
+    "name": "Gage Larvadain",
+    "position": "WR",
+    "team": "BAL",
+    "fantasyProsId": 27829,
+    "gsisId": "00-0040259"
+  },
+  {
     "sleeperId": "13110",
     "name": "Zach Horton",
     "position": "TE",
@@ -6662,6 +6670,14 @@
     "team": "MIA",
     "fantasyProsId": 28163,
     "gsisId": "00-0041579"
+  },
+  {
+    "sleeperId": "13430",
+    "name": "RJ Maryland",
+    "position": "TE",
+    "team": "PIT",
+    "fantasyProsId": 27341,
+    "gsisId": null
   },
   {
     "sleeperId": "13431",
