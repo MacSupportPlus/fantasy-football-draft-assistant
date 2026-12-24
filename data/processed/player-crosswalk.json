@@ -280,14 +280,6 @@
     "gsisId": "00-0031492"
   },
   {
-    "sleeperId": "2750",
-    "name": "DeAndre Carter",
-    "position": "WR",
-    "team": "DET",
-    "fantasyProsId": 14103,
-    "gsisId": "00-0031763"
-  },
-  {
     "sleeperId": "2944",
     "name": "Matt LaCosse",
     "position": "TE",
@@ -760,6 +752,14 @@
     "gsisId": null
   },
   {
+    "sleeperId": "4574",
+    "name": "Cooper Rush",
+    "position": "QB",
+    "team": "PIT",
+    "fantasyProsId": 16477,
+    "gsisId": "00-0033662"
+  },
+  {
     "sleeperId": "4602",
     "name": "Robert Tonyan",
     "position": "TE",
@@ -982,14 +982,6 @@
     "team": "DEN",
     "fantasyProsId": 17253,
     "gsisId": "00-0034348"
-  },
-  {
-    "sleeperId": "5086",
-    "name": "Marquez Valdes-Scantling",
-    "position": "WR",
-    "team": "DAL",
-    "fantasyProsId": 17528,
-    "gsisId": "00-0034272"
   },
   {
     "sleeperId": "5095",
@@ -2816,14 +2808,6 @@
     "gsisId": "00-0037755"
   },
   {
-    "sleeperId": "8220",
-    "name": "Sincere McCormick",
-    "position": "RB",
-    "team": "SF",
-    "fantasyProsId": 23172,
-    "gsisId": "00-0037509"
-  },
-  {
     "sleeperId": "8223",
     "name": "Velus Jones Jr.",
     "position": "WR",
@@ -2950,6 +2934,14 @@
     "team": "IND",
     "fantasyProsId": 24561,
     "gsisId": "00-0037292"
+  },
+  {
+    "sleeperId": "8500",
+    "name": "John FitzPatrick",
+    "position": "TE",
+    "team": "KC",
+    "fantasyProsId": 24181,
+    "gsisId": "00-0037306"
   },
   {
     "sleeperId": "8523",
@@ -4576,14 +4568,6 @@
     "gsisId": "00-0039650"
   },
   {
-    "sleeperId": "11964",
-    "name": "Dayton Wade",
-    "position": "WR",
-    "team": "MIN",
-    "fantasyProsId": 26406,
-    "gsisId": "00-0039259"
-  },
-  {
     "sleeperId": "11994",
     "name": "Kameron Johnson",
     "position": "WR",
@@ -4603,7 +4587,7 @@
     "sleeperId": "12045",
     "name": "Jack Westover",
     "position": "TE",
-    "team": "WAS",
+    "team": "NE",
     "fantasyProsId": 26436,
     "gsisId": "00-0039305"
   },
@@ -5520,14 +5504,6 @@
     "gsisId": "00-0040081"
   },
   {
-    "sleeperId": "12826",
-    "name": "Ulysses Bentley IV",
-    "position": "RB",
-    "team": "CLE",
-    "fantasyProsId": 23112,
-    "gsisId": "00-0040476"
-  },
-  {
     "sleeperId": "12829",
     "name": "Coleman Owen",
     "position": "WR",
@@ -6067,7 +6043,7 @@
     "sleeperId": "13292",
     "name": "Lake McRee",
     "position": "TE",
-    "team": "PIT",
+    "team": "ARI",
     "fantasyProsId": 28164,
     "gsisId": null
   },
@@ -7166,6 +7142,14 @@
     "team": "MIA",
     "fantasyProsId": null,
     "gsisId": "00-0041436"
+  },
+  {
+    "sleeperId": "14041",
+    "name": "Anderson Castle",
+    "position": "RB",
+    "team": "TB",
+    "fantasyProsId": 28903,
+    "gsisId": null
   },
   {
     "sleeperId": "HOU",

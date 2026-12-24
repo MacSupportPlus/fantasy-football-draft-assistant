@@ -190,6 +190,20 @@
   },
   {
     "source": "fantasypros",
+    "name": "Sincere McCormick",
+    "position": "RB",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Marquez Valdes-Scantling",
+    "position": "WR",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
     "name": "Michael Woods II",
     "position": "WR",
     "team": "FA",
@@ -423,6 +437,13 @@
     "source": "fantasypros",
     "name": "Logan Thomas",
     "position": "TE",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "DeAndre Carter",
+    "position": "WR",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -939,13 +960,6 @@
   },
   {
     "source": "fantasypros",
-    "name": "Cooper Rush",
-    "position": "QB",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
     "name": "Javon Baker",
     "position": "WR",
     "team": "FA",
@@ -1011,6 +1025,13 @@
     "source": "fantasypros",
     "name": "Anthony Schwartz",
     "position": "WR",
+    "team": "FA",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "fantasypros",
+    "name": "Ulysses Bentley IV",
+    "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -1207,13 +1228,6 @@
     "source": "fantasypros",
     "name": "Jack Velling",
     "position": "TE",
-    "team": "FA",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "fantasypros",
-    "name": "Anderson Castle",
-    "position": "RB",
     "team": "FA",
     "reason": "no-name-match"
   },
@@ -1681,6 +1695,13 @@
   },
   {
     "source": "nflverse",
+    "name": "DeAndre Carter",
+    "position": "WR",
+    "team": "CHI",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
     "name": "Jake Kumerow",
     "position": "WR",
     "team": "BUF",
@@ -2094,13 +2115,6 @@
   },
   {
     "source": "nflverse",
-    "name": "Cooper Rush",
-    "position": "QB",
-    "team": "DAL",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
     "name": "Keelan Cole",
     "position": "WR",
     "team": "LV",
@@ -2314,6 +2328,13 @@
     "name": "Dontrell Hilliard",
     "position": "RB",
     "team": "TEN",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
+    "name": "Marquez Valdes-Scantling",
+    "position": "WR",
+    "team": "NO",
     "reason": "no-name-match"
   },
   {
@@ -4005,13 +4026,6 @@
   },
   {
     "source": "nflverse",
-    "name": "John FitzPatrick",
-    "position": "TE",
-    "team": "GB",
-    "reason": "no-name-match"
-  },
-  {
-    "source": "nflverse",
     "name": "Kwamie Lassiter",
     "position": "WR",
     "team": "CIN",
@@ -4379,6 +4393,13 @@
     "name": "J.J. Russell",
     "position": "ILB",
     "team": "TB",
+    "reason": "no-name-match"
+  },
+  {
+    "source": "nflverse",
+    "name": "Sincere McCormick",
+    "position": "RB",
+    "team": "LV",
     "reason": "no-name-match"
   },
   {
