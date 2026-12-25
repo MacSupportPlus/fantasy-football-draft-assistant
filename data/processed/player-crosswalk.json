@@ -5324,7 +5324,7 @@
     "name": "Cam Miller",
     "position": "QB",
     "team": "GB",
-    "fantasyProsId": null,
+    "fantasyProsId": 27289,
     "gsisId": "00-0040222"
   },
   {
@@ -6653,7 +6653,7 @@
     "position": "TE",
     "team": "PIT",
     "fantasyProsId": 27341,
-    "gsisId": null
+    "gsisId": "00-0040945"
   },
   {
     "sleeperId": "13431",
@@ -6917,7 +6917,7 @@
     "position": "TE",
     "team": "CHI",
     "fantasyProsId": 28597,
-    "gsisId": null
+    "gsisId": "00-0041170"
   },
   {
     "sleeperId": "13726",
@@ -7076,7 +7076,7 @@
     "name": "Damon Bankston",
     "position": "RB",
     "team": "MIN",
-    "fantasyProsId": null,
+    "fantasyProsId": 28816,
     "gsisId": "00-0041139"
   },
   {
